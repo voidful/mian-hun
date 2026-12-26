@@ -43,6 +43,25 @@ class DirectoryTests(unittest.TestCase):
         self.assertFalse(list(find(a, query='大角', max_price=339)))
         self.assertFalse(list(find(a, query='大角', max_wait=60)))
 
+    def test_place_terms_do_not_match_other_branches_or_station_names(self):
+        for city in ("台北", "臺北", "台北市"):
+            with self.subTest(city=city):
+                thick = list(find(self.rows, query=city + " 濃厚"))
+                self.assertTrue(thick)
+                self.assertEqual({s["city"] for s in thick}, {"台北市"})
+                district = list(find(iter(self.rows), query=city + " 中山 雞白湯"))
+                self.assertTrue(district)
+                self.assertEqual({s["district"] for s in district}, {"中山區"})
+                self.assertEqual(district, list(find(self.rows, query=city + " 中山區 雞白湯")))
+                nearby = list(find(self.rows, query=city + " 中山站"))
+                self.assertIn("大同區", {s["district"] for s in nearby})
+                self.assertTrue(all("中山" in s["mrt"].split("/") for s in nearby))
+
+    def test_shared_city_and_county_name(self):
+        self.assertEqual({s["city"] for s in find(self.rows, query="新竹")}, {"新竹市", "新竹縣"})
+        self.assertEqual({s["city"] for s in find(self.rows, query="新竹市")}, {"新竹市"})
+        self.assertFalse(list(find(self.rows, query="台中市 台北市")))
+
     def test_exact_wait_minutes(self):
         self.assertEqual([wait_minutes(t) for t in ('免排隊', '5分', '15分', '25分', '45分', '開門即滿')],
                          [0, 5, 15, 25, 45, None])

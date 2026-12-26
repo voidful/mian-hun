@@ -530,8 +530,8 @@ section,#cnt,.sc,button,input{scroll-margin-top:86px}
 <section id="finder"><div class="w">
 <div class="sl rv">RAMEN FINDER</div>
 <h2 class="st rv">找到你的命定拉麵</h2>
-<p class="ss"><span id="coverage">正在讀取店家資料。若無法顯示，請參閱<a href="https://github.com/voidful/mian-hun/blob/main/references/shops-detailed.md">店家索引</a>。</span><br>價格、評分與等候時間為歷史參考。出發前請確認分店公告。</p>
-<div class="fc rv"><div class="sb-wrap"><span class="sb-icon">🔍</span><input type="search" class="sb" id="si" aria-label="搜尋店名、地區、湯頭或捷運" placeholder="試試 臺北 大安 醬油"></div></div>
+<p class="ss"><span id="coverage">正在讀取店家資料。若無法顯示，請參閱<a href="https://github.com/voidful/mian-hun/blob/main/references/shops-detailed.md">店家索引</a>。</span><br>價格、評分與等候時間為歷史參考。出發前請確認分店公告。<br><span id="placeHelp">地名請用空格分開。「中山」找行政區，「中山站」找捷運站。</span></p>
+<div class="fc rv"><div class="sb-wrap"><span class="sb-icon">🔍</span><input type="search" class="sb" id="si" aria-describedby="placeHelp" aria-label="搜尋店名、地區、湯頭或捷運" placeholder="試試 臺北 大安 醬油"></div></div>
 <div class="limits">
   <label>估價上限（元）<input id="budget" type="number" inputmode="numeric" min="0" step="1" placeholder="不限"></label>
   <button type="button" id="clear" class="fb">清除條件</button>
@@ -610,5 +610,5 @@ const bw=document.getElementById('bowlWrap');
 if(bw){for(let i=0;i<14;i++){const p=document.createElement('div');p.className='sakura';const s=3+Math.random()*5;p.style.cssText=`width:${s}px;height:${s}px;left:${10+Math.random()*80}%;top:${-5+Math.random()*12}%;animation-delay:${Math.random()*8}s;animation-duration:${5+Math.random()*5}s;--sx:${(Math.random()-.5)*50}px;--rot:${360+Math.random()*720}deg;opacity:0`;bw.appendChild(p)}}
 
 </script>
-<script src="finder.js?v=91e8bd07e360"></script>
+<script src="finder.js?v=112c8e9844c0"></script>
 </body></html>

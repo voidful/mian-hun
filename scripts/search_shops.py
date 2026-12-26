@@ -20,9 +20,32 @@ def wait_minutes(value):
     return int(match[1]) if match else None
 
 
+def area_names(value):
+    name = normalize(value)
+    if len(name) >= 3 and name[-1] in "縣市區鄉鎮":
+        return {name, name[:-1]}
+    return {name}
+
+
+def station_names(value):
+    return {name if name.endswith("站") else name + "站"
+            for part in value.split("/") if (name := normalize(part)) not in ("", "—")}
+
+
 def find(shops, *, city="", district="", broth="", query="", max_price=None,
          max_wait=None, include_history=False):
     city, district, broth = map(normalize, (city, district, broth))
+    terms = set(normalize(query).split())
+    if terms:
+        # Interpret only complete tokens as places. A mention in the history
+        # of a branch or the name of a nearby station is not its address.
+        source = shops = list(shops)
+        for field, names in (("city", area_names), ("district", area_names), ("mrt", station_names)):
+            known = {name for shop in source for name in names(shop.get(field, ""))}
+            requested = terms & known
+            if requested:
+                shops = [shop for shop in shops if requested <= names(shop.get(field, ""))]
+                terms -= requested
     for shop in shops:
         if not include_history and shop["status"] != "candidate":
             continue
@@ -40,13 +63,13 @@ def find(shops, *, city="", district="", broth="", query="", max_price=None,
         values = [shop.get(key, "") for key in
                   ("id", "name", "previous_name", "city", "district", "address", "mrt", "specialties")]
         text = normalize(" ".join(values + shop["broth_types"] + shop["tags"]))
-        if all(term in text for term in normalize(query).split()):
+        if all(term in text for term in terms):
             yield shop
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("query", nargs="?", default="", help="店名、地址或多個關鍵字，以空格分隔")
+    parser.add_argument("query", nargs="?", default="", help="關鍵字用空格分隔。中山指行政區，中山站指捷運站")
     parser.add_argument("--city", default="", help="縣市，例如臺北市")
     parser.add_argument("--district", default="", help="行政區，例如大安區")
     parser.add_argument("--broth", default="", help="湯頭，例如醬油")

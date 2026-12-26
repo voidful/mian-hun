@@ -102,17 +102,37 @@ function matchesFeature(s, feature) {
   return [...s.b, ...s.t, s.s].some(text => text.includes(feature));
 }
 
+function areaNames(text) {
+  const name = normal(text);
+  return name.length >= 3 && /[縣市區鄉鎮]$/.test(name) ? [name, name.slice(0, -1)] : [name];
+}
+
+function stationNames(text) {
+  return text.split('/').map(normal).filter(name => name && name !== '—')
+    .map(name => name.endsWith('站') ? name : name + '站');
+}
+
+const locationNames = {};
+
 function matchingShops() {
-  const terms = normal(el('si').value).split(/\s+/);
+  const terms = new Set(normal(el('si').value).split(/\s+/).filter(Boolean));
+  let pool = available;
+  for (const [key, known] of Object.entries(locationNames)) {
+    const requested = [...terms].filter(term => known.has(term));
+    if (requested.length) {
+      pool = pool.filter(shop => requested.every(term => shop[key].includes(term)));
+      requested.forEach(term => terms.delete(term));
+    }
+  }
   const cap = el('budget').value === '' ? Infinity : el('budget').valueAsNumber;
   if (!el('budget').validity.valid) return [];
   const {c, b, f, s: order} = filters;
-  const result = available.filter(shop => {
+  const result = pool.filter(shop => {
     if (c === 'more' && cities.some(name => shop.c.startsWith(name))) return false;
     if (!['all', 'more'].includes(c) && !shop.c.startsWith(c)) return false;
     if (b !== 'all' && !shop.b.some(broth => broth.includes(b))) return false;
     if (shop.hi > cap || !matchesFeature(shop, f)) return false;
-    return terms.every(term => shop.search.includes(term));
+    return [...terms].every(term => shop.search.includes(term));
   });
   if (order === 'r') result.sort((a,b) => b.r - a.r);
   if (order === 'p') result.sort((a,b) => a.p - b.p);
@@ -229,7 +249,13 @@ function roll() {
 
 if (available.length) {
   for (const s of available) {
+    s.cityNames = areaNames(s.c);
+    s.districtNames = areaNames(s.d);
+    s.stationNames = stationNames(s.m);
     s.search = normal([s.id, s.n, s.previous_name, s.c, s.d, s.a, s.m, s.s, ...s.b, ...s.t].join(' '));
+  }
+  for (const key of ['cityNames', 'districtNames', 'stationNames']) {
+    locationNames[key] = new Set(available.flatMap(shop => shop[key]));
   }
   for (let i=available.length-1; i>0; i--) {
     const j = Math.floor(Math.random() * (i+1));
