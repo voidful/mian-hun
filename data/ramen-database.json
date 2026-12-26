@@ -1,9 +1,12 @@
 {
   "meta": {
-    "name": "麵魂台灣拉麵完整資料庫",
-    "version": "6.0-gamified",
-    "updated": "2026-04-16",
-    "count": 211
+    "name": "麵魂台灣拉麵資料庫",
+    "version": "6.1",
+    "updated": "2026-12-27",
+    "count": 211,
+    "snapshot": "2026-04-16",
+    "notes": "updated 為本檔修訂日。原始資料日期見 snapshot。價格、評分和等候為舊資料估計，無即時店況。僅推薦 status 為 candidate 的紀錄。",
+    "candidates": 200
   },
   "shops": [
     {
@@ -14,61 +17,69 @@
       "address": "忠孝東路四段216巷33弄6號1樓",
       "mrt": "忠孝敦化",
       "broth_types": [
-        "雞白湯",
+        "雞清湯",
         "醬油"
       ],
       "broth_detailed": [
-        "雞白湯",
+        "雞清湯",
         "醬油"
       ],
-      "specialties": "醬油焦香拉麵|大角擔擔麵",
+      "specialties": "雞清湯醬油拉麵",
       "price_min": 270,
       "price_max": 340,
       "price_avg": 290,
       "rating": 4.6,
-      "wait_time": "免排隊",
+      "wait_time": "未知",
       "tags": [
-        "雞湯",
-        "免排"
+        "雞湯"
       ],
       "features": [
-        "雞湯",
-        "免排"
+        "雞湯"
       ],
-      "notes": "雞香濃郁不膩，夏天免排隊優勢",
+      "notes": "食記提及豬叉燒與雞叉燒，今日餐點與排隊狀況請另查。",
       "source": "IG @ramen_roamers",
-      "badge": ""
+      "badge": "",
+      "status": "candidate",
+      "source_title": "銀狐食記（2025-06-24）",
+      "source_url": "https://www.sfoxstudio.com/18798/dajiao-clear-chicken-soap-shoyu-ramen/",
+      "source_checked": "2026-12-27",
+      "source_scope": "台北店地址、雞清湯醬油拉麵，當次單品 270 元"
     },
     {
       "id": "yin-jia-zhongshan",
-      "name": "隱家拉麵 中山店",
+      "name": "隱家拉麵 赤峰店",
       "city": "台北市",
-      "district": "中山區",
+      "district": "大同區",
       "address": "南京西路25巷28號",
       "mrt": "中山",
       "broth_types": [
-        "雞白湯"
+        "豚骨",
+        "醬油"
       ],
       "broth_detailed": [
-        "雞白湯"
+        "豚骨醬油"
       ],
-      "specialties": "柚香雞白湯",
+      "specialties": "豚骨醬油拉麵",
       "price_min": 260,
       "price_max": 330,
       "price_avg": 280,
       "rating": 4.7,
       "wait_time": "30分",
       "tags": [
-        "柚香",
-        "泡系"
+        "中山商圈"
       ],
       "features": [
-        "柚香",
-        "泡系"
+        "中山商圈"
       ],
-      "notes": "泡系口感與果香風味",
+      "notes": "舊資料以中山商圈標記，門牌在大同區。",
       "source": "IG @ramen_roamers",
-      "badge": ""
+      "badge": "",
+      "status": "candidate",
+      "previous_name": "隱家拉麵 中山店",
+      "source_title": "食尚玩家・隱家拉麵赤峰店",
+      "source_url": "https://supertaste.tvbs.com.tw/infocard/25317",
+      "source_checked": "2026-12-27",
+      "source_scope": "分店名稱、大同區地址、豚骨醬油拉麵"
     },
     {
       "id": "niu-bang-zhongli",
@@ -101,7 +112,8 @@
       ],
       "notes": "台灣少見牛骨系",
       "source": "台灣拉麵協會",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "sheng-wang",
@@ -134,7 +146,12 @@
       ],
       "notes": "台灣拉麵愛好會2021-2023年度冠軍三連霸，累計6度受賞，入「殿堂」不再參選。舊址中山北路一段94號已搬遷。",
       "source": "台灣拉麵愛好會2023票選",
-      "badge": ""
+      "badge": "",
+      "status": "candidate",
+      "source_title": "波妮說食話・台北拉麵整理",
+      "source_url": "https://foodieteller.com/taipei-ramen-package/",
+      "source_checked": "2026-12-27",
+      "source_scope": "文章所列店名與地址"
     },
     {
       "id": "yan-liu-taipei",
@@ -165,7 +182,8 @@
       ],
       "notes": "確認地址：重慶南路一段116號。另有林森分店：林森北路133巷7號。龍蝦清湯、干貝清湯為人氣品項。2023年度愛好會第2名。",
       "source": "台灣拉麵協會",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "menya-musashi",
@@ -198,7 +216,8 @@
       ],
       "notes": "確認營業中，全台6家分店：本店（台北車站M6出口誠品站前B1）、神山店（中山站）、光復店（國父紀念館站，2023底開幕）、信義店（Dream Plaza B2）、台中首店（JMall 2樓）、武骨店（Global Mall新左營3樓）。2023年營收1.2億元，平均客單價370元。",
       "source": "台灣拉麵協會",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "totto-ramen-main",
@@ -229,7 +248,12 @@
       ],
       "notes": "來自紐約，營業至凌晨4點",
       "source": "Google Maps",
-      "badge": ""
+      "badge": "",
+      "status": "candidate",
+      "source_title": "波妮說食話・台北拉麵整理",
+      "source_url": "https://foodieteller.com/taipei-ramen-package/",
+      "source_checked": "2026-12-27",
+      "source_scope": "文章所列店名與地址"
     },
     {
       "id": "menya-itto",
@@ -260,9 +284,14 @@
         "日本來台",
         "魚介"
       ],
-      "notes": "",
+      "notes": "舊址僅供查考，其他分店另查。",
       "source": "台灣拉麵協會",
-      "badge": ""
+      "badge": "",
+      "status": "reported_closed",
+      "source_title": "經理人・麵屋一燈南京店",
+      "source_url": "https://www.managertoday.com.tw/articles/view/69717",
+      "source_checked": "2026-12-27",
+      "source_scope": "南京店最後營業日為 2024-12-28，限此分店"
     },
     {
       "id": "ippudo-taipei",
@@ -293,7 +322,8 @@
       ],
       "notes": "全台約20-21家分店。北部12家為主力，包括台北大巨蛋店（旗艦Bar業態）、中山本店（拉麵居酒屋）等。近期新開大葉高島屋天母店(2025)、新店裕隆城店(2026)。中部有台中高鐵店、台中漢神洲際店(2026/4/10)。南部有台南高鐵店、台南南紡店、左營高鐵店、漢神巨蛋店。新光三越台中中港店可能已停業。",
       "source": "Google Maps",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "tunjing-ramen",
@@ -326,7 +356,8 @@
       ],
       "notes": "全台6家分店：敦南店（首店）、中山店、新光三越A8店、林口三井店、新竹巨城店、台中誠品店。高雄夢時代店（2025/2歇業）及台南南紡店已關閉。台中以南目前僅剩台中誠品1家。2025/9舉辦登台14週年活動。",
       "source": "Google Maps",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "chikumo",
@@ -359,7 +390,12 @@
       ],
       "notes": "",
       "source": "Google Maps",
-      "badge": ""
+      "badge": "",
+      "status": "candidate",
+      "source_title": "波妮說食話・台北拉麵整理",
+      "source_url": "https://foodieteller.com/taipei-ramen-package/",
+      "source_checked": "2026-12-27",
+      "source_scope": "文章所列店名與地址"
     },
     {
       "id": "kanzuri-shinn",
@@ -392,7 +428,8 @@
       ],
       "notes": "確認地址仁愛路四段228-6號。另有鴨蔥店（嘉興街315號）、魚水店（基隆路一段428號）。",
       "source": "2023票選",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "ramen-seven-bird",
@@ -425,7 +462,8 @@
       ],
       "notes": "台中拉麵天王",
       "source": "台中拉麵推薦",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "sake-no-daisuke",
@@ -458,7 +496,8 @@
       ],
       "notes": "七面鳥二號店，免費白飯",
       "source": "台中拉麵推薦",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "genki-shrimp",
@@ -491,7 +530,8 @@
       ],
       "notes": "台灣最蝦的拉麵",
       "source": "台中拉麵地圖",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "yoshi-ramen-taichung",
@@ -524,7 +564,8 @@
       ],
       "notes": "",
       "source": "Google Maps",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "niu-an",
@@ -557,7 +598,8 @@
       ],
       "notes": "狸匠體系，牛骨湯頭。2023年度愛好會第8名。確認地址：文心路三段107-16號",
       "source": "台中拉麵推薦",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "ramen-chu",
@@ -588,7 +630,8 @@
       ],
       "notes": "四大天王之「初」，蔥量超多",
       "source": "高雄拉麵推薦",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "shodai-hanayama",
@@ -619,7 +662,8 @@
       ],
       "notes": "高雄少見牛骨白湯",
       "source": "高雄拉麵推薦",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "ichibon-ramen",
@@ -650,7 +694,8 @@
       ],
       "notes": "湯頭香滑濃稠，膠質豐富",
       "source": "高雄拉麵推薦",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "wolong-ramen",
@@ -685,7 +730,8 @@
       ],
       "notes": "可自由搭配調味",
       "source": "高雄拉麵推薦",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "hengbin-puli",
@@ -718,13 +764,14 @@
       ],
       "notes": "需現場抽單候位",
       "source": "Google Maps",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "ramen-nagi",
       "name": "Nagi豚骨拉麵凪",
       "city": "台北市",
-      "district": "大安區",
+      "district": "萬華區",
       "address": "漢中街52號6樓",
       "mrt": "西門",
       "broth_types": [
@@ -749,7 +796,12 @@
       ],
       "notes": "",
       "source": "2023 Top85",
-      "badge": ""
+      "badge": "",
+      "status": "candidate",
+      "source_title": "Ramen Nagi 台灣官網",
+      "source_url": "https://www.ramennagi.com.tw/nagi/zh-tw/-locations/430620CE28244E3BB41E7BD776DDD04C",
+      "source_checked": "2026-12-27",
+      "source_scope": "西門店名稱與漢中街地址"
     },
     {
       "id": "menya-sanshi",
@@ -774,7 +826,8 @@
       "features": [],
       "notes": "",
       "source": "2023 Top85",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "qian-xi",
@@ -799,7 +852,8 @@
       "features": [],
       "notes": "",
       "source": "台中7大",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kitaho",
@@ -826,7 +880,8 @@
       "features": [],
       "notes": "",
       "source": "台中7大",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "menya-seiryu",
@@ -853,7 +908,8 @@
       "features": [],
       "notes": "",
       "source": "台中7大",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "akakuma-ramen",
@@ -880,7 +936,8 @@
       "features": [],
       "notes": "台中人氣拉麵店",
       "source": "台灣拉麵協會",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "ichiran-taipei",
@@ -909,9 +966,14 @@
         "24小時",
         "連鎖"
       ],
-      "notes": "天然豚骨拉麵現行售價310元/碗（2024/4/1起調漲）。2025/3改裝、6/12重新開幕，座位從60席減至54席。加麵60元、半熟蛋40元、叉燒65元。",
+      "notes": "價格與營業時間請以該店公告為準。",
       "source": "Klook 2026台北拉麵推薦; ANIKO台北拉麵30家",
-      "badge": ""
+      "badge": "",
+      "status": "candidate",
+      "source_title": "一蘭台灣門市據點",
+      "source_url": "https://ichiran.com.tw/shop/stores.aspx",
+      "source_checked": "2026-12-27",
+      "source_scope": "分店名稱與地址"
     },
     {
       "id": "ichigen-taipei",
@@ -948,14 +1010,15 @@
       ],
       "notes": "北海道蝦頭熬製湯底，台灣限定淡麗口味",
       "source": "Klook 2026台北拉麵推薦",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "sanran-taipei",
       "name": "山嵐拉麵 公館店",
       "city": "台北市",
       "district": "中正區",
-      "address": "羅斯福路四段136巷",
+      "address": "羅斯福路四段136巷1弄13號1樓",
       "mrt": "公館",
       "broth_types": [
         "豚骨",
@@ -981,7 +1044,12 @@
       ],
       "notes": "豬背脂熬湯，油量/麵條/辣度可客製。公館/大安/中山三店",
       "source": "trip.com 2026台北拉麵12間",
-      "badge": ""
+      "badge": "",
+      "status": "needs_review",
+      "source_title": "台灣公司資訊・樂心地有限公司",
+      "source_url": "https://tw-company.info/company/43948384",
+      "source_checked": "2026-12-27",
+      "source_scope": "公館店登記地址與非營業中註記，店況待核"
     },
     {
       "id": "bokuyo-ramen",
@@ -1014,7 +1082,8 @@
       ],
       "notes": "泡系雞豚拉麵超有特色，免費加麵吃到飽",
       "source": "ANIKO台北拉麵30家",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "enishi-taipei",
@@ -1047,7 +1116,8 @@
       ],
       "notes": "京都拉麵名店「餘香sugari」海外首店，白Carbonara沾麵極特別",
       "source": "ANIKO台北拉麵30家",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kanazawa-ramen",
@@ -1080,14 +1150,15 @@
       ],
       "notes": "190元無限加麵加飯，CP值最高。Google千則評價4.5星",
       "source": "ANIKO台北拉麵30家",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "tonjin-ramen",
       "name": "豚人拉麵",
       "city": "台北市",
       "district": "大安區",
-      "address": "忠孝東路四段216巷",
+      "address": "忠孝東路四段170巷5弄10號",
       "mrt": "忠孝敦化",
       "broth_types": [
         "豚骨"
@@ -1107,9 +1178,14 @@
       "features": [
         "免費加麵"
       ],
-      "notes": "東區230元大份量豚骨，免費加麵一次",
-      "source": "ANIKO台北拉麵30家; 波妮說食話",
-      "badge": ""
+      "notes": "出發前請向店家確認最新地址與菜單。",
+      "source": "瑪姬幸福過日子",
+      "badge": "",
+      "status": "candidate",
+      "source_title": "瑪姬幸福過日子・豚人台灣本店",
+      "source_url": "https://maggieblog.tw/post-35137897/",
+      "source_checked": "2026-12-27",
+      "source_scope": "台灣本店地址與豚骨拉麵"
     },
     {
       "id": "nioya-ramen",
@@ -1142,7 +1218,8 @@
       ],
       "notes": "超特別濃厚牡蠣湯頭，無限加麵免費",
       "source": "ANIKO台北拉麵30家; vocus台北拉麵地圖",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "chickenking-ramen",
@@ -1175,7 +1252,8 @@
       ],
       "notes": "五之神製作所第二品牌。營業到凌晨3點。2021新人賞",
       "source": "拉麵浪人; ETtoday 2021新星; marieClaire",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "chosei-shiobito",
@@ -1208,7 +1286,8 @@
       ],
       "notes": "天母/北投/辛亥/民生/劍潭五店。150-190元超平價，營業到深夜12點",
       "source": "拉麵浪人深夜拉麵12間",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "wasou-ramen",
@@ -1243,7 +1322,8 @@
       ],
       "notes": "鷹流創始人鷹老新店，只做宵夜場22:00-01:00。生薑湯頭獨特",
       "source": "拉麵浪人深夜拉麵12間",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "takumo-ramen",
@@ -1274,7 +1354,8 @@
       ],
       "notes": "米其林一星職人打造，日本嚴選麵體。僅此一家，必排隊",
       "source": "marieClaire台北雞白湯10間; Klook",
-      "badge": "🌟 米其林"
+      "badge": "🌟 米其林",
+      "status": "candidate"
     },
     {
       "id": "chicken2-ramen",
@@ -1305,7 +1386,12 @@
       ],
       "notes": "份量分大雞/小雞/小小雞，粗細麵可選，鹹度油度可調",
       "source": "marieClaire台北雞白湯10間; 波妮說食話",
-      "badge": ""
+      "badge": "",
+      "status": "candidate",
+      "source_title": "波妮說食話・台北拉麵整理",
+      "source_url": "https://foodieteller.com/taipei-ramen-package/",
+      "source_checked": "2026-12-27",
+      "source_scope": "文章所列店名與地址"
     },
     {
       "id": "shiyan-ramen",
@@ -1338,7 +1424,8 @@
       ],
       "notes": "泡系拉麵，午晚不同菜單。2023年度愛好會第10名。確認地址：開封街一段90號",
       "source": "好好玩FUNIT台北拉麵地圖",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "peng-xing",
@@ -1371,7 +1458,12 @@
       ],
       "notes": "勝王/鬼金棒同店主。乾物清湯濃縮鮮美。首屆新人王冠軍",
       "source": "ETtoday 2021新星20家(台灣拉麵愛好會授權)",
-      "badge": ""
+      "badge": "",
+      "status": "needs_review",
+      "source_title": "愛食記・烹星食記",
+      "source_url": "https://ifoodie.tw/post/630cd4acbaf6d31b56369493",
+      "source_checked": "2026-12-27",
+      "source_scope": "舊食記地點資訊與收錄地址不一致，待確認"
     },
     {
       "id": "tenjiku-ramen",
@@ -1400,7 +1492,8 @@
       ],
       "notes": "290元含雞豬鴨、干貝、鮭魚卵，中山站高CP值",
       "source": "vocus台北拉麵地圖2025",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "goshinno-ramen",
@@ -1433,7 +1526,8 @@
       ],
       "notes": "東京新宿蝦味名店，濃厚蝦湯+醬汁蝦沾麵。限定款龍蝦沾麵",
       "source": "波波黛莉2020金賞; ETtoday 2021",
-      "badge": "⭐ 金賞"
+      "badge": "⭐ 金賞",
+      "status": "candidate"
     },
     {
       "id": "chen-ramen",
@@ -1468,7 +1562,8 @@
       ],
       "notes": "前鷹流大師兄獨立。2023年度愛好會第4名。確認地址：文化路110號",
       "source": "妞新聞2022 Top10",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "haoka-ramen",
@@ -1499,7 +1594,8 @@
       ],
       "notes": "145元起無限續麵+甜點吃到飽。全台CP值最高拉麵品牌。永和/板橋/中和多店",
       "source": "dalang.tw 2026平價拉麵10家",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "xuanri-ramen",
@@ -1530,7 +1626,8 @@
       ],
       "notes": "獨特香濃水果系拉麵，排隊再久都值得。黃金品嚐15分鐘",
       "source": "dalang.tw 2026平價拉麵; fooder_tw 2026",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "lijiang-ramen",
@@ -1561,7 +1658,8 @@
       ],
       "notes": "台中超火紅深夜拉麵，必點大盛系列超划算。續麵一球免費",
       "source": "dalang.tw 2026; fooder_tw 2026",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "yamashita-park",
@@ -1592,7 +1690,8 @@
       ],
       "notes": "有囍Yoshi Ramen姊妹店，不拘泥框架的創意雞白湯。金賞認證",
       "source": "妞新聞2022 Top10; 波波黛莉2020",
-      "badge": "⭐ 金賞"
+      "badge": "⭐ 金賞",
+      "status": "candidate"
     },
     {
       "id": "senxi-ramen",
@@ -1625,7 +1724,8 @@
       ],
       "notes": "金典綠園道內，鹽味/醬油/濃湯/辛口多選擇。190元起",
       "source": "波波黛莉2020金賞",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kichikichi",
@@ -1658,7 +1758,8 @@
       ],
       "notes": "限定辣雞白：日本紅白味噌+鬼椒+花椒+青花椒。2020/2023金賞入選",
       "source": "自由時報玩咖 2023 Top10; 好好玩FUNIT",
-      "badge": "⭐ 金賞"
+      "badge": "⭐ 金賞",
+      "status": "candidate"
     },
     {
       "id": "donzan-ramen",
@@ -1691,7 +1792,8 @@
       ],
       "notes": "貍匠系列新店，主打豪爽二郎風拉麵。推薦大食量麵友連打牛庵+吞山郎",
       "source": "ETtoday 2021新星(台灣拉麵愛好會)",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "xinxin-ramen",
@@ -1726,7 +1828,8 @@
       ],
       "notes": "日本師傅親自掌廚，自家製麵條，價格平實。台中/高雄也有分店",
       "source": "Klook 2026台北拉麵推薦",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "tokunooya",
@@ -1757,7 +1860,12 @@
       ],
       "notes": "日本人老闆，正統橫濱家系特濃豚骨醬油",
       "source": "波妮說食話2025台北拉麵12間",
-      "badge": ""
+      "badge": "",
+      "status": "candidate",
+      "source_title": "波妮說食話・台北拉麵整理",
+      "source_url": "https://foodieteller.com/taipei-ramen-package/",
+      "source_checked": "2026-12-27",
+      "source_scope": "文章所列店名與地址"
     },
     {
       "id": "menya-domoto",
@@ -1788,7 +1896,8 @@
       ],
       "notes": "190元起免費續麵一次，客製化麵條與口味",
       "source": "dalang.tw 2026平價拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "junkyu-ichiu",
@@ -1821,7 +1930,8 @@
       ],
       "notes": "台南在地人唯一推薦，每日限定隱藏版。客製化麵條與湯頭濃度，純天然食材",
       "source": "dalang.tw 2026; trip.com台南拉麵8間; Klook台南12間; 黛西台南9間",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "candidate"
     },
     {
       "id": "orenobuta",
@@ -1852,7 +1962,8 @@
       ],
       "notes": "永康十大必吃。堅持日本標準細麵。牆面貼嚴禁拍照超過10秒標示。附桂花紅茶冰沙",
       "source": "trip.com台南拉麵8間; 台南女孩凱莉; vocus台南永康拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "renhu-ramen",
@@ -1885,7 +1996,8 @@
       ],
       "notes": "南紡附近濃郁系豚骨。招待醃蘿蔔。煮干拉麵是特色",
       "source": "黛西台南9間; 台南女孩凱莉",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "goshi-ramen",
@@ -1916,7 +2028,8 @@
       ],
       "notes": "只在晚上販售、每日限量30碗。露天攤車形式，不到200元超實惠",
       "source": "trip.com台南拉麵8間; 台南女孩凱莉",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "bailu-ramen",
@@ -1947,7 +2060,8 @@
       ],
       "notes": "清爽文青風雞白湯拉麵，使用米其林等級薩索雞，超嫩美味",
       "source": "台南女孩凱莉",
-      "badge": "🌟 米其林"
+      "badge": "🌟 米其林",
+      "status": "candidate"
     },
     {
       "id": "umami-ramen",
@@ -1978,7 +2092,8 @@
       ],
       "notes": "西門路超人氣日式拉麵，豚骨魚介/濃厚豚雞，值得回訪",
       "source": "台南女孩凱莉",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "nani-men",
@@ -2011,7 +2126,8 @@
       ],
       "notes": "台南少見的日式沾麵專門。新美街新寵兒，日式風格吧檯",
       "source": "妳好南搞台南拉麵5間",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "shuanghe-ramen",
@@ -2042,7 +2158,8 @@
       ],
       "notes": "善化區起家。日式販賣機+橘色車站座椅。柚子鹽和櫻花蝦是台南少見口味",
       "source": "trip.com台南拉麵8間; Dcard台南拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "menya-hiroshi",
@@ -2073,22 +2190,21 @@
       ],
       "notes": "新竹超人氣排隊名店，一天只營業3.5小時。濃厚豚骨+手工Q彈麵體。濃湯SP必點",
       "source": "趣趣14家; polstartech新竹16家; GOMAJI Top10",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "candidate"
     },
     {
       "id": "hiro\\",
-      "name": "Hiro\\",
+      "name": "Hiro's らぁ麵 Kitchen 新竹本店",
       "city": "新竹市",
-      "district": "東區",
+      "district": "北區",
       "address": "長安街76號",
       "mrt": "",
       "broth_types": [
-        "豚骨",
-        "雞白湯"
+        "豚骨"
       ],
       "broth_detailed": [
-        "豚骨",
-        "雞白湯"
+        "豚骨"
       ],
       "specialties": "每日限定湯頭|炙燒叉燒壽司捲",
       "price_min": 300,
@@ -2097,16 +2213,20 @@
       "rating": 4.7,
       "wait_time": "45分",
       "tags": [
-        "職人級",
-        "每週只開兩天"
+        "新竹本店"
       ],
       "features": [
-        "職人級",
-        "每週只開兩天"
+        "新竹本店"
       ],
       "notes": "",
       "source": "mian-hun merged",
-      "badge": ""
+      "badge": "",
+      "status": "candidate",
+      "previous_name": "Hiro\\",
+      "source_title": "台灣拉麵愛好會・新竹本店資料",
+      "source_url": "https://www.ramenclub.tw/shop-pages/enhanced-shop.php?id=350",
+      "source_checked": "2026-12-27",
+      "source_scope": "新竹本店店名、所在行政區和豚骨湯頭"
     },
     {
       "id": "shinko-ramen",
@@ -2137,7 +2257,8 @@
       ],
       "notes": "大阪直傳細麵專賣。炙燒五花叉燒+脆皮口感。營業到午夜。干貝鹽沾麵為新竹限定",
       "source": "趣趣14家; polstartech; GOMAJI Top10",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "dajiao-hsinchu",
@@ -2170,7 +2291,8 @@
       ],
       "notes": "日籍主廚主理。舒肥薄切叉燒類似西班牙生火腿。雞清湯鹽味柚香是人氣王",
       "source": "趣趣14家; polstartech; 輕旅行; 踢小米",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "menya-yoshimitsu",
@@ -2201,7 +2323,8 @@
       ],
       "notes": "湯體濃厚不死鹹。豚骨+全雞熬煮。洋蔥丁+青蔥段消除油膩。新竹排隊名店",
       "source": "趣趣14家; 嗨我是紹",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "rante-ramen",
@@ -2234,7 +2357,8 @@
       ],
       "notes": "溏心蛋造型超可愛(哆啦A夢/兔兔/熊熊)。湯濃度/麵硬度可客製。豚骨濃郁順口",
       "source": "GOMAJI Top10; polstartech; 輕旅行",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "ryota-ramen",
@@ -2267,7 +2391,8 @@
       ],
       "notes": "東京名店はやし家學徒開設。五種日本魚乾煨煮18小時。一樓拉麵二樓清酒吧",
       "source": "GOMAJI Top10; polstartech",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "yokohama-ie",
@@ -2300,7 +2425,8 @@
       ],
       "notes": "日本師傅主理的正宗橫濱家系。新竹少見的沾麵也有供應",
       "source": "polstartech; 踢小米",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "toriuen-ramen",
@@ -2333,7 +2459,8 @@
       ],
       "notes": "主打雞湯拉麵。雞貝清湯加入牡蠣海味，鹹淡適中所有人都會喜歡",
       "source": "polstartech新竹16家",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "tonkeigyo",
@@ -2366,7 +2493,8 @@
       ],
       "notes": "粗麵極高評價！白湯和松露醬油兩種湯底。麵體嚼勁完美抓附湯汁。豬雞叉燒鮮嫩",
       "source": "polstartech新竹16家",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "menya-noh",
@@ -2399,7 +2527,8 @@
       ],
       "notes": "Dcard推薦林口拉麵。嚴選夢幻麵條+精心熬製湯頭。每天限量口味",
       "source": "dalang.tw 2026平價拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "sharaku-ramen",
@@ -2432,7 +2561,8 @@
       ],
       "notes": "護城河旁老字號。種類豐富(拉麵/定食/咖喱/炸物)。初次來訪麵硬湯濃是定番",
       "source": "polstartech新竹16家",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "chixi-ramen",
@@ -2467,7 +2597,9 @@
       ],
       "notes": "金典綠園道3F。190元起的平價好選擇",
       "source": "波波黛莉2020金賞",
-      "badge": ""
+      "badge": "",
+      "status": "duplicate",
+      "duplicate_of": "senxi-ramen"
     },
     {
       "id": "cailiang-ramen",
@@ -2500,7 +2632,8 @@
       ],
       "notes": "台南少有的二郎系拉麵專賣店。大份量蔬菜+滿滿叉燒",
       "source": "妳好南搞台南拉麵5間",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "menya-sho",
@@ -2531,7 +2664,8 @@
       ],
       "notes": "大順路排隊名店。清/濃湯+鹹度+麵硬度客製。免費續一碗麵。大片叉燒覆蓋整碗",
       "source": "GOMAJI高雄10間; Jeremy高雄拉麵; PopDaily高雄10家",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "jungle-ramen",
@@ -2566,7 +2700,8 @@
       ],
       "notes": "120-140元超佛心價！六種口味。營業到凌晨1:30。忠孝夜市旁宵夜首選",
       "source": "GOMAJI高雄10間",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "nakamura-kh",
@@ -2599,7 +2734,8 @@
       ],
       "notes": "漢神百貨對面。濃厚雞湯底+超厚叉燒。塩拉麵鮮甜+滿滿青蔥。期間限定隱藏菜色",
       "source": "GOMAJI高雄10間",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "tazuke-ramen",
@@ -2632,7 +2768,8 @@
       ],
       "notes": "鹽埕大眾食堂。每天限量豚骨高湯。濃淡/麵硬可選。蔥山拉麵蔥花超滿",
       "source": "虎麗笑嗨嗨高雄拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "tazuke-jiro",
@@ -2665,7 +2802,8 @@
       ],
       "notes": "田介2號店。二郎風濃厚豚骨醬油+爆多肉菜。橫網大二郎是4倍份量",
       "source": "虎麗笑嗨嗨; 茉莉小姐說說話",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "men-on-soup",
@@ -2696,7 +2834,8 @@
       ],
       "notes": "左營新開文青風。雞骨熬煮高湯。微飽/滿足兩種份量。現點現炸牛蒡是亮點",
       "source": "虎麗笑嗨嗨",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "takizawa-kh",
@@ -2731,7 +2870,8 @@
       ],
       "notes": "文化中心旁開8年老店。博多豚骨12hr熬煮+淡麗清雞湯。週五六日限定蟹棒味噌",
       "source": "虎麗笑嗨嗨",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "hare-ramen-kh",
@@ -2766,7 +2906,8 @@
       ],
       "notes": "150-170元超平價！大骨蔬菜熬9hr。鹹淡/麵硬可調。豬油拌飯也推薦",
       "source": "妞新聞高雄10間; 虎麗笑嗨嗨",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kenda-ramen",
@@ -2801,7 +2942,8 @@
       ],
       "notes": "美術館附近。全品項雞大骨熬製。清湯(醬油/鹽味)+濃湯(雞白)。春夏限定柚子系列",
       "source": "妞新聞高雄10間",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kaneda-kh",
@@ -2832,7 +2974,8 @@
       ],
       "notes": "來自福岡元祖九州泡系豚骨。濃郁順口好吃。富國公園旁",
       "source": "茉莉小姐說說話 高雄40家",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "volcano-kh",
@@ -2861,7 +3004,8 @@
       ],
       "notes": "台北知名鬼金棒「辣麻味噌拉麵」在高雄的傳人開的店",
       "source": "茉莉小姐說說話 高雄40家",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "taikai-kh",
@@ -2892,7 +3036,8 @@
       ],
       "notes": "日本九州福岡老闆開的博多豚骨。三種濃淡可選。熊本黑蒜為高雄限定。竹北也有分店",
       "source": "虎麗笑嗨嗨; 趣趣新竹14家(竹北)",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "ichiran-taoyuan",
@@ -2921,9 +3066,14 @@
         "一蘭",
         "Outlet"
       ],
-      "notes": "天然豚骨拉麵現行售價310元/碗（2024/4/1起調漲）",
+      "notes": "價格與營業時間請以該店公告為準。",
       "source": "Google Maps",
-      "badge": ""
+      "badge": "",
+      "status": "needs_review",
+      "source_title": "一蘭台灣門市據點",
+      "source_url": "https://ichiran.com.tw/shop/stores.aspx",
+      "source_checked": "2026-12-27",
+      "source_scope": "官網據點清單未見此分店，待確認"
     },
     {
       "id": "ippudo-taoyuan",
@@ -2954,7 +3104,8 @@
       ],
       "notes": "一風堂桃園分店",
       "source": "Google Maps",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "menya-taka-kh",
@@ -2985,7 +3136,8 @@
       ],
       "notes": "高雄首間泡系拉麵。細緻泡沫帶來綿密口感。日籍師傅活力「いらっしゃいませ」",
       "source": "美食好芃友",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "ichipon-owl",
@@ -3018,7 +3170,8 @@
       ],
       "notes": "文青裝潢有「高雄最美拉麵」稱號。雞骨+蔬菜清爽路線。豬雞叉燒達到肥瘦平衡",
       "source": "趣趣高雄12家",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "seiryu-ramen-kh",
@@ -3051,7 +3204,8 @@
       ],
       "notes": "美術館附近。博多雞豚濃郁不膩。鬼獄辛辣含自製辣味噌+角煮叉燒。免費加半球麵",
       "source": "虎麗笑嗨嗨 2025",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "ramen-tenman",
@@ -3082,7 +3236,8 @@
       ],
       "notes": "楠梓最強泡沫系雞白湯搬來南高雄。滑順綿密口感推薦必吃",
       "source": "茉莉小姐說說話",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "幸花-kh",
@@ -3113,7 +3268,8 @@
       ],
       "notes": "全台連鎖九州雞白湯。139-230元平價正統日式。黑蒜/松露推薦",
       "source": "妞新聞高雄10間",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "ichiran-taichung",
@@ -3142,9 +3298,14 @@
         "一蘭",
         "三號店"
       ],
-      "notes": "確認存在且營業中。2021/11/24開幕，為台灣第二家分店。座位41席，營業時間10:00至翌日01:30。天然豚骨拉麵310元。",
+      "notes": "價格與營業時間請以該店公告為準。",
       "source": "trip.com 2026台北拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "candidate",
+      "source_title": "一蘭台灣門市據點",
+      "source_url": "https://ichiran.com.tw/shop/stores.aspx",
+      "source_checked": "2026-12-27",
+      "source_scope": "分店名稱與地址"
     },
     {
       "id": "teichiba-hualien",
@@ -3175,7 +3336,8 @@
       ],
       "notes": "每日新鮮魚骨熬湯，花蓮排隊王",
       "source": "bigfang.tw; GOMAJI花蓮9間",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "candidate"
     },
     {
       "id": "kuroshio-hualien",
@@ -3204,7 +3366,8 @@
       ],
       "notes": "一蘭式可調濃淡軟硬，黑蒜湯頭層次豐富",
       "source": "jumpman.tw花蓮拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "shojin-hualien",
@@ -3235,7 +3398,8 @@
       ],
       "notes": "花蓮第一間拉麵專賣。舒肥牛腰脊配煙燻豚五花",
       "source": "趣趣花蓮拉麵",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "candidate"
     },
     {
       "id": "chicken-white-hualien",
@@ -3268,7 +3432,8 @@
       ],
       "notes": "花蓮首間全雞拉麵，每日限量50碗。黑潮姊妹品牌",
       "source": "jumpman.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "shinda-hualien",
@@ -3299,7 +3464,8 @@
       ],
       "notes": "暴力系濃厚豚骨，免費加麵",
       "source": "tutufoodaholic.tw",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "oda-hualien",
@@ -3332,7 +3498,8 @@
       ],
       "notes": "120元起百元平價。純豬骨熬湯融合在地剝皮辣椒",
       "source": "tutufoodaholic.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kura-hualien",
@@ -3367,7 +3534,8 @@
       ],
       "notes": "百元秒飛日本。有店貓陪吃",
       "source": "GOMAJI花蓮9間",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "hala-ramen",
@@ -3398,7 +3566,8 @@
       ],
       "notes": "台東人氣No.1，Google 4.7。厚切叉燒入口即化",
       "source": "janice.life",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "candidate"
     },
     {
       "id": "shu-ramen",
@@ -3429,7 +3598,8 @@
       ],
       "notes": "台東最美拉麵店，100元起。開業十年搬遷升級",
       "source": "cc2kitchen.com",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "li-ramen",
@@ -3460,7 +3630,8 @@
       ],
       "notes": "滿滿動漫公仔的平價拉麵。寵物友善",
       "source": "janice.life",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "yamakoshi-chiayi",
@@ -3493,7 +3664,8 @@
       ],
       "notes": "嘉義最強排隊名店，每日湯底不同",
       "source": "amonblog.com; 趣趣嘉義11家",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "candidate"
     },
     {
       "id": "shouya-chiayi",
@@ -3524,7 +3696,8 @@
       ],
       "notes": "嘉義評分最高4.8，泡系雞白湯如奶蓋般綿密",
       "source": "kielkiel.com",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "goshi-chiayi",
@@ -3555,7 +3728,8 @@
       ],
       "notes": "雞白湯專賣攤車，限量販售賣完即止",
       "source": "amonblog.com",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "yamazaki-chiayi",
@@ -3590,7 +3764,8 @@
       ],
       "notes": "日本東京老闆經營，日本食材正宗風味",
       "source": "damon624.pixnet.net",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "mokushin-chiayi",
@@ -3623,7 +3798,8 @@
       ],
       "notes": "師承東京名店。巷弄攤車每日限量",
       "source": "amonblog.com",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "mr-ramen-chiayi",
@@ -3654,7 +3830,8 @@
       ],
       "notes": "日本社長連鎖品牌，可全面客製化",
       "source": "GOMAJI嘉義11選",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "takino-chiayi",
@@ -3685,7 +3862,8 @@
       ],
       "notes": "正宗橫濱家系拉麵，免費加麵或白飯",
       "source": "ants.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "shouya-douliu",
@@ -3716,7 +3894,8 @@
       ],
       "notes": "斗六拉麵指標，三種叉燒多汁，免費加麵",
       "source": "v84454058.pixnet.net",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "jingxuan-douliu",
@@ -3751,7 +3930,8 @@
       ],
       "notes": "太平老街日式拉麵，雲林少見二郎系與沾麵",
       "source": "ants.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "santon-douliu",
@@ -3782,7 +3962,8 @@
       ],
       "notes": "僅8席座位。老闆赴日精進，斗六最強豚骨",
       "source": "ants.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "teichiba-keelung",
@@ -3813,7 +3994,8 @@
       ],
       "notes": "花蓮名店進駐正濱漁港彩虹屋，基隆限定品項",
       "source": "keelunghihi.com.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "uto-keelung",
@@ -3844,7 +4026,8 @@
       ],
       "notes": "前森拉麵主廚。僅6席職人吧台",
       "source": "keelunghihi.com.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "tsukimi-keelung",
@@ -3875,7 +4058,8 @@
       ],
       "notes": "廟口旁台日混搭，豬腳拉麵獨創，免費加麵吃到飽",
       "source": "keelunghihi.com.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kawasaki-keelung",
@@ -3912,7 +4096,8 @@
       ],
       "notes": "免費飲品冰淇淋無限享用，CP值超高",
       "source": "GOMAJI基隆Top5; keelunghihi",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "onisho-keelung",
@@ -3943,7 +4128,8 @@
       ],
       "notes": "連鎖品牌進駐廟口，口味穩定價格親民",
       "source": "keelunghihi.com.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "meguro-pingtung",
@@ -3978,7 +4164,8 @@
       ],
       "notes": "日本老闆開設道地拉麵，濃厚度接近一蘭",
       "source": "ifoodie.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "yokoyamaya-pingtung",
@@ -4011,7 +4198,8 @@
       ],
       "notes": "日本老闆台灣太太經營，職人町文青風格",
       "source": "sushigraffiti.com",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "hachiman-pingtung",
@@ -4042,7 +4230,8 @@
       ],
       "notes": "品項豐富多樣，加麵僅20元",
       "source": "hemich.pixnet.net",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "azumura-pingtung",
@@ -4073,7 +4262,8 @@
       ],
       "notes": "60年代日式復古風，營業至深夜23:30",
       "source": "chaoerh.pixnet.net",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "yunhe-kenting",
@@ -4104,7 +4294,8 @@
       ],
       "notes": "恆春超人氣排隊店，墾丁旅遊必吃",
       "source": "趣趣屏東拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "harayama-changhua",
@@ -4137,7 +4328,8 @@
       ],
       "notes": "市場罕見鴨湯專賣，佛心價130元起",
       "source": "ants.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "yanki-changhua",
@@ -4170,7 +4362,8 @@
       ],
       "notes": "巷弄日式風情，浮世繪牆面裝潢",
       "source": "GOMAJI彰化拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kadonoya-yuanlin",
@@ -4201,7 +4394,8 @@
       ],
       "notes": "老闆赴日靜岡拜師，深耕近十年",
       "source": "nanai.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "chosei-yuanlin",
@@ -4236,7 +4430,8 @@
       ],
       "notes": "來自台北天母，每日熬八小時，深夜營業至凌晨",
       "source": "nanai.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kouka-yuanlin",
@@ -4267,7 +4462,8 @@
       ],
       "notes": "每天新鮮熬煮10小時雞白湯，八種口味",
       "source": "pingu.blog",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "menhunka-yilan",
@@ -4298,7 +4494,8 @@
       ],
       "notes": "東海岸最強豚骨。每日限量。食尚玩家推薦",
       "source": "Pixnet YANG漾",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "candidate"
     },
     {
       "id": "wotai-yilan",
@@ -4331,7 +4528,8 @@
       ],
       "notes": "柴火熬煮限量湯頭。攤車風格，可擼店貓",
       "source": "kafkalin.com",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "isshin-yilan",
@@ -4362,7 +4560,8 @@
       ],
       "notes": "赴日學藝每日限量200碗，免費浴衣拍照體驗",
       "source": "walkerland.com.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kimura-yilan",
@@ -4395,7 +4594,8 @@
       ],
       "notes": "老宅改造文青風，傳承伊豆手藝，黑蒜湯頭驚豔",
       "source": "smallesa2022.pixnet.net",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "leshan-jiaoxi",
@@ -4428,7 +4628,8 @@
       ],
       "notes": "全台獨創泡腳吃拉麵，礁溪觀光必訪",
       "source": "suni.tw; niniyeh.com",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "chiho-miaoli",
@@ -4465,7 +4666,8 @@
       ],
       "notes": "苗栗拉麵天花板。五種湯頭免費加麵",
       "source": "linnote.com",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "menya-ugyo",
@@ -4500,7 +4702,8 @@
       ],
       "notes": "獨創石斑魚白湯，全台最強魚介系",
       "source": "huablog.tw",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "candidate"
     },
     {
       "id": "original-miaoli",
@@ -4535,7 +4738,8 @@
       ],
       "notes": "在地經營十年，165元起，飲料無限暢飲",
       "source": "vivawei.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "suixin-ramen",
@@ -4568,7 +4772,8 @@
       ],
       "notes": "原羅東名店遷永和。一碗三種叉燒(雞豬鴨)",
       "source": "愛食記ifoodie",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "koaka-ramen",
@@ -4601,7 +4806,8 @@
       ],
       "notes": "中永和最高CP值！135元起含叉燒溏心蛋，無限加麵",
       "source": "愛食記ifoodie",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "suien-sanchong",
@@ -4636,7 +4842,8 @@
       ],
       "notes": "一碗三種肉(炙燒叉燒+煎雞腿+舒肥)加溏心蛋",
       "source": "Google Maps",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kumakoshi-xinzhuang",
@@ -4667,7 +4874,8 @@
       ],
       "notes": "新莊最強拉麵，Google 2689則4.6。每月9號百岳限定$200",
       "source": "Google Maps",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "candidate"
     },
     {
       "id": "aoyama-xizhi",
@@ -4698,7 +4906,8 @@
       ],
       "notes": "2023年開業清湯系，營業時間極短需提早登記",
       "source": "WalkerLand窩客島",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "keita-tamsui",
@@ -4729,7 +4938,8 @@
       ],
       "notes": "日籍青森老闆，澎湖丁香魚熬煮正宗煮干，台灣罕見",
       "source": "愛食記ifoodie.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "soton-banqiao",
@@ -4760,7 +4970,8 @@
       ],
       "notes": "師出鷹流蘭丸體系，分日本原味/台灣味，免費續麵。清湯拉麵僅$99",
       "source": "多篇部落格",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "haruki-banqiao",
@@ -4791,7 +5002,8 @@
       ],
       "notes": "板橋醬油拉麵代表，舒肥叉燒極嫩",
       "source": "萍子upssmile",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "iho-ramen",
@@ -4824,7 +5036,8 @@
       ],
       "notes": "一人職人店，每日僅40碗。Google 4.9極高評分。2023愛好會TOP5",
       "source": "vocus; 自由時報玩咖2023 Top10",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "senkou-taipei",
@@ -4859,7 +5072,8 @@
       ],
       "notes": "2025年新開幕話題店。「千口」巧妙組成「舌」字。每碗3片厚切牛舌",
       "source": "自由時報玩咖",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "kichikichi-neihu",
@@ -4890,7 +5104,12 @@
       ],
       "notes": "お帰り體系，雞白湯先驅。2023年度愛好會第7名。",
       "source": "自由時報玩咖; 台灣拉麵愛好會2023",
-      "badge": "⭐ 金賞"
+      "badge": "⭐ 金賞",
+      "status": "candidate",
+      "source_title": "波妮說食話・台北拉麵整理",
+      "source_url": "https://foodieteller.com/taipei-ramen-package/",
+      "source_checked": "2026-12-27",
+      "source_scope": "文章所列店名與地址"
     },
     {
       "id": "pool-yin-ramen",
@@ -4921,7 +5140,8 @@
       ],
       "notes": "雞白湯專門店。trip.com特派員私心推薦回訪率100%",
       "source": "trip.com 2026台北拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kuma2-ramen",
@@ -4954,7 +5174,8 @@
       ],
       "notes": "內湖隱藏巷弄，豚骨/雞白湯雙選，湯賣完即打烊",
       "source": "marieClaire台北雞白湯10間",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kuroshio-ramen",
@@ -4983,7 +5204,9 @@
       ],
       "notes": "一蘭式可調濃淡軟硬，黑蒜湯頭層次豐富",
       "source": "jumpman.tw花蓮拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "duplicate",
+      "duplicate_of": "kuroshio-hualien"
     },
     {
       "id": "yankui-changhua",
@@ -5016,7 +5239,9 @@
       ],
       "notes": "巷弄日式風情，浮世繪牆面裝潢",
       "source": "GOMAJI彰化拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "duplicate",
+      "duplicate_of": "yanki-changhua"
     },
     {
       "id": "ugyo-toufen",
@@ -5051,7 +5276,9 @@
       ],
       "notes": "獨創石斑魚白湯。卡布奇諾蝦湯拉麵",
       "source": "huablog.tw",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "duplicate",
+      "duplicate_of": "menya-ugyo"
     },
     {
       "id": "zhishuang-ramen",
@@ -5084,7 +5311,8 @@
       ],
       "notes": "西餐技法融入日式拉麵，紹興酒溏心蛋，僅12席吧台",
       "source": "TALKace 2025新開幕; Nash's Wonderland; Jeremyfoodie",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "ryunokokyu-ramen",
@@ -5119,7 +5347,8 @@
       ],
       "notes": "確認營業中，已擴展至2家分店。總店（中山店）2024/6開幕；士林二店（文林路132號）2025/6/17開幕。士林店限定「蛤？龍蝦雞白」每日限量20碗。高顏值配料鮭魚卵海葡萄，免費加清湯加麵。",
       "source": "upssmile.com; life-taste.com; jeremyfoodie.tw",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "tsuru-ramen",
@@ -5152,7 +5381,8 @@
       ],
       "notes": "確認營業中。2024/9/7試營運。主打雞白湯拉麵，提供鶴立雞白湯、鹽味雞湯、醬油雞湯三種口味，價格約280-360元。文青木質裝潢，採點餐機自助點餐。",
       "source": "jeremyfoodie.tw; hellokids.tw",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "teichiba-taipei",
@@ -5183,7 +5413,8 @@
       ],
       "notes": "確認已開幕營業。2025/8/16開幕，為花蓮品牌全台第五家分店。位於晶華酒店旁獨棟建築，兩層樓約30席，營業時間11:00-15:00/17:00-24:00，無公休。台北限定與「杜甲A-Ma」聯名沾麵350元。",
       "source": "TALKace; bigfang.tw",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "ramen-uosakae",
@@ -5218,7 +5449,8 @@
       ],
       "notes": "確認營業中，目前3家分店確認營運：中和店（民享街94號）、大安店（瑞安街260-3號）、中山新店（大同區赤峰街49巷18號2樓，2025/6開幕）。板橋府中店（2024/12開幕）IG未列出，可能已歇業。基本款拉麵僅170元，CP值極高。",
       "source": "驗證報告2026-04; ramenroamer; mymarcy.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "bokuyo-update",
@@ -5251,7 +5483,9 @@
       ],
       "notes": "台北少見貝系醬油，全品項無限加麵，公館老宅改造",
       "source": "mibaoma.tw; yam Travel",
-      "badge": ""
+      "badge": "",
+      "status": "duplicate",
+      "duplicate_of": "bokuyo-ramen"
     },
     {
       "id": "maruzou-sanchong",
@@ -5284,7 +5518,8 @@
       ],
       "notes": "三重第一拉麵店，全雞入湯金黃清澈鮮美，僅7-8席",
       "source": "Nash's Wonderland pixnet",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "candidate"
     },
     {
       "id": "uminekotei",
@@ -5319,7 +5554,8 @@
       ],
       "notes": "每年入選拉麵愛好會票選名店，每月29日肉肉日叉燒加量",
       "source": "PopDaily新北拉麵8家",
-      "badge": "⭐ 金賞"
+      "badge": "⭐ 金賞",
+      "status": "candidate"
     },
     {
       "id": "kinomoto-luzhou",
@@ -5350,7 +5586,8 @@
       ],
       "notes": "蘆洲唯一雞白湯專門店，一人店品質不含糊，碗具加熱講究，6種以上轉味",
       "source": "Nash's Wonderland",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "shinen-tucheng",
@@ -5381,7 +5618,8 @@
       ],
       "notes": "2023/8開業即衝上Google 4.7高分，隱藏版土城美食",
       "source": "travelwithvina.com",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "tunjing-linkou",
@@ -5414,7 +5652,8 @@
       ],
       "notes": "東京池袋創業23年名店，免服務費，桌上芝麻蒜泥辣油自取",
       "source": "ANIKO台北30家",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "geki-reiken",
@@ -5445,7 +5684,8 @@
       ],
       "notes": "2020台中銀賞，每月限定風味，担々麺被封天花板。男湯/女湯二選一",
       "source": "houpiblog.tw; polstartech台中拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "tonkotsu-issho",
@@ -5476,7 +5716,8 @@
       ],
       "notes": "獨特發酵熟成工法，湯頭膠質豐沛，太平區代表名店",
       "source": "polstartech台中; safood.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "chosei-taichung",
@@ -5507,7 +5748,8 @@
       ],
       "notes": "天母名店2024/3南下台中，$160起最話題深夜拉麵，營業至凌晨",
       "source": "polstartech台中",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "kitaho-taichung",
@@ -5540,7 +5782,9 @@
       ],
       "notes": "日籍老闆，麵條全手工自製，紫蘇清湯淡雅獨特",
       "source": "polstartech台中",
-      "badge": ""
+      "badge": "",
+      "status": "duplicate",
+      "duplicate_of": "kitaho"
     },
     {
       "id": "akimei-taichung",
@@ -5571,7 +5815,8 @@
       ],
       "notes": "貍匠旗下品牌，台中首家鴨白湯。金字塔蒜炒野菜+整隻鴨腿超霸氣",
       "source": "polstartech台中拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kuroshin-wufeng",
@@ -5604,7 +5849,8 @@
       ],
       "notes": "新人賞全台前十，西餐手法巧思，甜點巴斯克乳酪蛋糕也必吃",
       "source": "polstartech台中拉麵",
-      "badge": "⭐ 金賞"
+      "badge": "⭐ 金賞",
+      "status": "candidate"
     },
     {
       "id": "yoshitsune-kh",
@@ -5635,7 +5881,8 @@
       ],
       "notes": "僅週五六賣拉麵(週三四賣咖哩飯)，每日限量，全高雄最難吃到的拉麵",
       "source": "Jeremy高雄拉麵; GOMAJI; PopDaily",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kobayashi-kh",
@@ -5668,7 +5915,8 @@
       ],
       "notes": "師承橫濱家系9年老店，投幣機點餐，可自選湯底濃淡",
       "source": "PopDaily高雄10家; jeremyfoodie.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "yojin-kh",
@@ -5701,7 +5949,8 @@
       ],
       "notes": "2024新開幕鳳山黑馬，追求單純極致旨味，僅收現金",
       "source": "GOMAJI高雄; jeremyfoodie.tw",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "ippudo-kh",
@@ -5732,7 +5981,8 @@
       ],
       "notes": "一風堂高雄分店，漢神巨蛋B1",
       "source": "Jeremy高雄拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "hourai-tainan",
@@ -5773,7 +6023,8 @@
       ],
       "notes": "日本人經營，使用麵票機，6種湯頭為台南最豐富",
       "source": "trip.com台南拉麵",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "juewan-tainan",
@@ -5804,7 +6055,8 @@
       ],
       "notes": "2024重新裝潢，LINE@可訂位，叉燒口感Q彈",
       "source": "tiyama.net; trip.com",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "akasaka-penghu",
@@ -5835,7 +6087,8 @@
       ],
       "notes": "日本電視冠軍王創立，3F海景用餐眺望馬公港",
       "source": "深度研究離島調查",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "candidate"
     },
     {
       "id": "yamahodo-penghu",
@@ -5866,7 +6119,8 @@
       ],
       "notes": "連鎖品牌進駐澎湖，菜單含火鍋定食炸物甜點",
       "source": "深度研究離島調查",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "muiki-kinmen",
@@ -5899,7 +6153,8 @@
       ],
       "notes": "金門最知名拉麵，雞白湯濃郁到上下嘴唇微黏住，有遊客專程再訪金門",
       "source": "愛食記; 深度研究離島",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "mengosha-nantou",
@@ -5931,7 +6186,8 @@
       ],
       "notes": "隱身田中央的屋台拉麵+披薩專賣，每日限量",
       "source": "deep research",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "seiran-qingjing",
@@ -5962,7 +6218,8 @@
       ],
       "notes": "全台海拔最高拉麵店，櫻花季可在花海中用餐",
       "source": "深度研究南投",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "yanchi-ramen",
@@ -5993,7 +6250,8 @@
       ],
       "notes": "塩琉新品牌，2023年愛好會新人賞金賞。中山戰區二店，大幅提升用餐環境",
       "source": "自由時報玩咖 2023 Top10",
-      "badge": "⭐ 金賞"
+      "badge": "⭐ 金賞",
+      "status": "candidate"
     },
     {
       "id": "tonari-ramen",
@@ -6024,7 +6282,8 @@
       ],
       "notes": "金賞名店お帰り的隔壁新品牌，延伸不同風味",
       "source": "台灣拉麵愛好會2023",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "ninan-tainan",
@@ -6055,7 +6314,8 @@
       ],
       "notes": "濃厚系家系拉麵大滿足，白飯小菜無限供應",
       "source": "台南女孩凱莉; Dcard台南",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "puli-yokohama",
@@ -6086,7 +6346,9 @@
       ],
       "notes": "2024新址貨櫃屋日式建築，在地茭白筍入拉麵。免費加麵+飲料無限暢飲",
       "source": "Google Maps 4.6",
-      "badge": ""
+      "badge": "",
+      "status": "duplicate",
+      "duplicate_of": "hengbin-puli"
     },
     {
       "id": "ichi-no-ana",
@@ -6121,7 +6383,8 @@
       ],
       "notes": "拉麵愛好會連續3年票選名店，台北CP值最高二郎系，另有板橋分店及沾麵專門店",
       "source": "pekoblog.tw; PopDaily; momoblog.tw",
-      "badge": "⭐ 金賞"
+      "badge": "⭐ 金賞",
+      "status": "candidate"
     },
     {
       "id": "kagari-taipei",
@@ -6152,7 +6415,8 @@
       ],
       "notes": "2024年6月重返台灣。東京米其林必比登推介(2016-2017)，湯底由日本鹿兒島赤雞萃取急速冷凍空運來台",
       "source": "vocus.cc; letsgojp.com; jeremyfoodie.tw; DailyView",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "okaeri-yangi",
@@ -6183,7 +6447,8 @@
       ],
       "notes": "延吉街傳奇排隊名店，僅14席，免費加麵加湯一次。2023愛好會年度第2名。隔壁另開「隣tonari」",
       "source": "ramenroamer.com; annieko.tw",
-      "badge": "⭐ 金賞"
+      "badge": "⭐ 金賞",
+      "status": "candidate"
     },
     {
       "id": "menya-teru",
@@ -6216,7 +6481,8 @@
       ],
       "notes": "大概率仍營業中。2019年曾傳出閉店消息，但公司登記稅籍狀態仍顯示「營業中」，Facebook粉專與Instagram持續更新。2024年仍有新食記發表，Uber Eats亦有店面頁面。",
       "source": "驗證報告2026-04; marukoblog.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "jinguji-kh",
@@ -6247,7 +6513,8 @@
       ],
       "notes": "名古屋世界首創二層泡雞白湯海外直營首店。2024/10開幕，上層泡沫+下層濃郁雙層湯頭",
       "source": "jas38.tw高雄40家; hoolee.tw",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "kurikawa-kh",
@@ -6280,7 +6547,8 @@
       ],
       "notes": "2024-2025新開幕，食券機+叫號入場新派流程",
       "source": "hoolee.tw高雄拉麵",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "sakaki-kh",
@@ -6313,7 +6581,8 @@
       ],
       "notes": "人氣品牌拉麵壹第3號店，特色純雞牡蠣沾麵結合雞白湯與牡蠣鮮美",
       "source": "jas38.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "yanagimachiya",
@@ -6344,7 +6613,8 @@
       ],
       "notes": "前麵屋牛一店主新開，Google 4.9超高分。免費加半球麵兩次及白飯，僅收現金",
       "source": "mymarcy.tw; Google Maps",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kurami-zhonghe",
@@ -6379,7 +6649,8 @@
       ],
       "notes": "小店面大人龍，限量叉燒飯必搶，免費續麵",
       "source": "UDN聯合新聞; ramenroamer.com",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kakurega-taichung",
@@ -6416,7 +6687,8 @@
       ],
       "notes": "台北赤峰街名店2024年進軍台中，一店可吃五種系統，台中限定品項常秒殺",
       "source": "polstartech台中拉麵; safood.tw",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "shuhali-taichung",
@@ -6451,7 +6723,8 @@
       ],
       "notes": "日本人老闆一人作業，2024新開幕，驚人4大系列30種口味，豚骨+雞骨雙骨湯底",
       "source": "polstartech; niniandblue.com",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "nanren-taichung",
@@ -6482,7 +6755,8 @@
       ],
       "notes": "台中最強熔岩拉麵！免機票品嘗大阪爆紅冰淋淋拉麵。抹茶泥起司泥味蕾大滿足",
       "source": "sunnylife.tw; safood.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "unmei-taichung",
@@ -6515,7 +6789,8 @@
       ],
       "notes": "2024年6月新開幕，日本主廚親自研製，台中車站附近日式老宅",
       "source": "polstartech台中拉麵",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "sandong-taoyuan",
@@ -6546,7 +6821,8 @@
       ],
       "notes": "連續兩年拉麵愛好會票選前十，桃園第一拉麵。一週僅營業四天、每天約3hr",
       "source": "blake.com.tw; bella.tw",
-      "badge": "⭐ 金賞"
+      "badge": "⭐ 金賞",
+      "status": "candidate"
     },
     {
       "id": "torachiyo-taoyuan",
@@ -6577,7 +6853,8 @@
       ],
       "notes": "鷹流老闆在桃園開設，桃園最強拉麵。自製手打麵，濃稠如醬汁，5:15即開始排隊",
       "source": "pipa0102.pixnet.net; LINE TODAY bella",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "candidate"
     },
     {
       "id": "gokusei-zhongli",
@@ -6612,7 +6889,8 @@
       ],
       "notes": "中壢拉麵戰區排隊名店，$170起超平價。碗底隨機再來一碗可兌換免費拉麵",
       "source": "Google Maps; 桃園拉麵blog",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "candidate"
     },
     {
       "id": "mujo-bade",
@@ -6643,7 +6921,8 @@
       ],
       "notes": "從八德攤車起家，雞清湯加檸檬柳橙片為一大特色，碗緣附柚子胡椒醬汁",
       "source": "Google Maps; 桃園拉麵blog",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     },
     {
       "id": "kogoya-bade",
@@ -6674,7 +6953,8 @@
       ],
       "notes": "源自米其林的湯頭配方，僅9席，提供擊敗雞白湯四部曲吃法教學",
       "source": "weshares.com.tw",
-      "badge": "🌟 米其林"
+      "badge": "🌟 米其林",
+      "status": "candidate"
     },
     {
       "id": "ishida-ichiryu",
@@ -6705,7 +6985,8 @@
       ],
       "notes": "日本福岡北九州蟬聯6次拉麵錦標賽冠軍+西日本百名店，台灣老闆赴日學藝完整移植。海外唯一分店",
       "source": "letsplaytrip.tw",
-      "badge": "🔥 人氣"
+      "badge": "🔥 人氣",
+      "status": "candidate"
     },
     {
       "id": "ramen-furen",
@@ -6736,7 +7017,8 @@
       ],
       "notes": "2024新開幕，從健康餐盒起家，雞白湯研發耗時半年以上，以淡麗概念詮釋",
       "source": "weshares.com.tw",
-      "badge": "🆕 新店"
+      "badge": "🆕 新店",
+      "status": "candidate"
     },
     {
       "id": "yen-itte",
@@ -6767,7 +7049,8 @@
       ],
       "notes": "主廚曾與米其林三星主廚Guy Savoy學習，融合台日法三元素。一樓拉麵二樓清酒吧",
       "source": "yeh0410.com",
-      "badge": "🌟 米其林"
+      "badge": "🌟 米其林",
+      "status": "candidate"
     },
     {
       "id": "azumura-kaohsiung",
@@ -6798,7 +7081,8 @@
       ],
       "notes": "大量蔬果+全雞+豬骨長時間熬煮，4種風味變化，愛吃肉可選特盛款附炙燒肋排",
       "source": "jas38.tw",
-      "badge": ""
+      "badge": "",
+      "status": "candidate"
     }
   ]
 }

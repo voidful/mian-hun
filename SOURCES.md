@@ -1,6 +1,24 @@
 # 📚 SOURCES.md — 資料來源與出處
 
-> 所有資料均來自公開資訊，僅供學習交流。每筆資料標記來源與最後驗證日期。
+> [逐店索引](references/shops-detailed.md) 列出地址、估價、狀態、原始標籤和可查的文章。下方是歷史資料蒐集清單，外部網站的店數與本庫範圍分開計算。
+
+## 如何使用來源
+
+- `source` 是匯入時的標籤，可能只是一個帳號或搜尋詞。例如大角與隱家原本只記載 IG @ramen_roamers，欠缺貼文網址。不能將該帳號當成直接證據。
+- `source_url`、`source_title`、`source_checked` 和 `source_scope` 記錄另行查到的文章、查閱日和這篇文章能支持的欄位。未提供時，直接說「未附逐店出處」。不能推論其他欄位已確認。
+- `meta.snapshot` 是原始資料日期，`meta.updated` 是整份檔案修訂日。未提供即時營業資料，標籤、過往等候、價格與評分都可能過期。
+- `candidate` 代表可供篩選，`reported_closed` 只適用於有停業報導的舊分店。`needs_review` 暫不推薦。`duplicate` 保留原始 ID，改查 `duplicate_of` 指向的主要紀錄。重複資料以同縣市、行政區、門牌和同店名稱人工比對。
+- 新增記錄請附可公開查閱的分店原文，以 HTTPS 連結並註明查閱範圍。若只有商圈或路名，出發前另查精確位置。地圖搜尋按鈕只是查詢入口。
+
+## 更正紀錄
+
+| 店名 | 依據 | 能確認的內容 |
+|---|---|---|
+| 麵屋一燈 | [經理人](https://www.managertoday.com.tw/articles/view/69717) | 南京店最後營業日為 2024-12-28 |
+| 隱家拉麵 | [食尚玩家](https://supertaste.tvbs.com.tw/infocard/25317) | 南京西路 25 巷的赤峰店屬大同區 |
+| 豚人拉麵 | [瑪姬幸福過日子](https://maggieblog.tw/post-35137897/) | 忠孝東路四段 170 巷 5 弄 10 號。原標籤所指的波妮整理文未列這家店 |
+| 大角拉麵 | [銀狐食記](https://www.sfoxstudio.com/18798/dajiao-clear-chicken-soap-shoyu-ramen/) | 台北店地址與雞清湯醬油品項，當次單價 270 元 |
+| 新竹 Hiro's | [新竹本店](https://www.ramenclub.tw/shop-pages/enhanced-shop.php?id=350) | 長安街 76 號在北區，補回截斷的店名 |
 
 ## Primary Sources
 
@@ -12,7 +30,7 @@
 - **Threads**: https://threads.com/@twramen.assoc
 - **Facebook**: https://facebook.com/taiwanramenassociation
 - **Data used**: Shop listings, association info, membership types
-- **Last verified**: 2026-04
+- **Historical list date**: 2026-04
 
 ### 2. 台灣拉麵愛好會 Taiwan Ramen Club
 - **Type**: Facebook community (est. ~2015)
@@ -23,7 +41,7 @@
 - **Data used**: Annual Golden Award results, shop rankings, community consensus
 - **Manager**: Stars Yang
 - **Events**: Annual vote every November
-- **Last verified**: 2026-04
+- **Historical list date**: 2026-04
 
 ### 3. 拉麵地圖 Ramen Map (ラーメン地図)
 - **Type**: Crowdsourced Google My Maps
@@ -41,13 +59,12 @@
   - 紅色: 綜合 377家
   - 灰色: 拌麵/担担/韓式/泰式 37家
   - 各色: 加盟連鎖 396家
-- **Last verified**: 2026-04
+- **Historical list date**: 2026-04
 
 ### 4. Google Maps
 - **Type**: Map & review platform
-- **Data used**: Ratings (4.0-5.0 scale), addresses, coordinates, operating hours
-- **Per-shop**: Each detailed shop's rating verified against Google Maps
-- **Last verified**: 2026-04
+- **Data used**: Map searches and historical references
+- **Historical list date**: 2026-04
 
 ## Secondary Sources (Media / Rankings)
 
@@ -63,7 +80,6 @@
 | ETtoday | 2021 疫情新星20家 | 2021-09 | https://www.ettoday.net/news/20210908/2075130.htm |
 | 食力 foodNEXT | Okaeri金賞蟬聯專訪 | N/A | https://www.foodnext.net/news/industry/paper/6111077816 |
 | Klook | 2026 台北拉麵推薦11家 | 2026-04 | https://www.klook.com/zh-TW/blog/ramen-taipei-taiwan/ |
-| fooder_tw | 2026 台灣必吃10大 | 2025-12 | https://foodertw.com/... |
 | 波妮說食話 | 2025 台北拉麵12間 | 2025-11 | https://foodieteller.com/taipei-ramen-package/ |
 
 ### Ramen Knowledge Sources
@@ -77,26 +93,3 @@
 | LINE購物 | 拉麵知識集 | https://buy.line.me/u/article/44776 |
 | 悠活原力 | 拉麵熱量比較 | https://www.yohopower.tw/blogs/health-note/125158 |
 | ETtoday健康 | 湯頭熱量排行 | https://health.ettoday.net/news/1320714 |
-
-## Data Quality Levels
-
-| Level | Meaning | Count |
-|-------|---------|-------|
-| `detailed` | Fully verified: address, MRT, price, rating, broth, specialty | 39 |
-| `placeholder` | Name + city + estimated broth type from map data | 1,030 |
-
-## Verification Process
-
-1. Cross-reference shop existence on Google Maps
-2. Verify address and MRT station
-3. Check rating on Google Maps (min 4.0 for inclusion)
-4. Confirm broth type from shop's own social media or reviews
-5. Price verified from recent reviews (within 6 months)
-6. Wait time estimated from community reports
-
-## Update Policy
-
-- Core 39 shops: Verified quarterly
-- Rankings: Updated annually after 台灣拉麵愛好會 vote (November)
-- New shops: Added via PR with source URL required
-- Closed shops: Marked as inactive after verification

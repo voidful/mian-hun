@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>麵魂 MIAN-HUN｜台灣拉麵指南</title>
-<meta name="description" content="台灣最完整拉麵推薦引擎。262家詳細驗證店家、拉麵知識百科、客製化推薦。">
+<meta name="description" content="按縣市、湯頭和預算找拉麵。附歷史估價、出處和拉麵知識。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Shippori+Mincho:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
@@ -209,26 +209,112 @@ section{padding:80px 0}
 @keyframes urGlow{0%{filter:hue-rotate(0deg) brightness(1) drop-shadow(0 0 10px rgba(210,157,56,0.5))}100%{filter:hue-rotate(30deg) brightness(1.2) drop-shadow(0 0 20px rgba(210,157,56,0.8))}}
 .g-sh{background:rgba(255,255,255,0.6);border:1px solid rgba(255,255,255,0.8);border-radius:16px;padding:24px;box-shadow:0 12px 32px rgba(0,0,0,0.06), inset 0 1px 1px #fff;margin-bottom:32px;text-align:left;position:relative}
 .g-btns{display:flex;gap:16px;justify-content:center}
+
+[hidden]{display:none!important}
+/* Search, record provenance and keyboard navigation */
+:root{--ink3:#675c54}
+:focus-visible{outline:3px solid #883017;outline-offset:4px}
+section,#cnt,.sc,button,input{scroll-margin-top:86px}
+#finder .fc{margin-top:16px;gap:9px}
+#finder .fb{min-height:44px;padding:8px 17px;background:white;border-color:#d9c9bb}
+#finder .fb.act,.nav-cta,.btn-p{background:#b43a1d;color:white}
+.limits{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:14px}
+#budget{margin-left:6px;padding:9px 10px;max-width:105px;border:1px solid #bda899;border-radius:10px;background:white;font-size:16px}
+#finder a{color:#91331c;text-decoration:underline;text-underline-offset:.18em}
+#finder .sc{display:flex;flex-direction:column;background:#fffdfa;min-width:0;overflow-wrap:anywhere}
+.sc-h{flex-wrap:wrap;gap:8px;align-items:center}
+.sc-n{flex:1 1 140px}
+.sc-r{margin-left:0;color:#815309;white-space:nowrap}
+.sc .tag,.chk-btn,.chk-btn.vsd{color:#91331c;background:#fbe9e0}
+.sc .tag-g{color:#724708;background:#f9efdc}
+.chk-btn{white-space:nowrap;min-height:42px;font-size:14px}
+.sc .sc-det{padding:10px 12px;background:#f7efe6;font-size:14px}
+.sc-dl{font-size:13px}
+.sc-loc{display:block;font-size:14px}
+.sc-details,.sc-source{position:relative;z-index:2;font-size:14px;color:var(--ink2);margin-top:12px}
+.sc-source{border-top:1px solid #e9dccf;padding-top:10px}
+.sc-source a{display:inline-block;padding:5px 0}
+.sc-tags{margin-bottom:8px}
+.sc-tags .tag{margin:0}
+#cnt{font-size:16px;color:var(--ink);padding:20px 0 0}
+#empty,#save-note{text-align:center;color:var(--ink2)}
+#loadMore{margin:32px auto 0}
+#loadMore:not([hidden]){display:block}
+#btnGacha{background:#b43a1d}
+.mdl{padding:0;border:0;max-width:none;max-height:none;width:100%;height:100%;background:transparent}
+.mdl:not([open]){display:none}
+.mdl[open]{opacity:1;pointer-events:auto}
+.mdl::backdrop{background:rgba(31,24,19,.65)}
+.mdl .mc{background:#fffaf5;max-height:94dvh;overflow:auto;transform:none;padding:28px 20px}
+.mc-cls{z-index:5}
+.g-sh{margin:12px 0 16px;padding:15px}
+.g-btns{flex-wrap:wrap;gap:10px}
+.g-btns .btn{padding:12px 18px}
+.g-rarity{margin:0 auto 5px;font-size:16px}
+.g-sh .sc-h{padding-right:16px}
+#finder .jump{padding:7px}
+@media(max-width:768px){
+  .w{padding:0 16px}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+  .hero-vis{margin:0}
+  .bowl-wrap{width:min(255px,82vw);height:265px}
+  .hero-stats{flex-direction:row;gap:12px;justify-content:space-between;align-items:flex-start}
+  .stat-n{font-size:28px}
+  .stat-l{font-size:12px}
+  .hero-ctas{gap:8px}
+  .hero-ctas .btn{padding:12px 15px}
+  .tr-grid,.bg,.kg,.cg,.sg{grid-template-columns:minmax(0,1fr)}
+  .logo{font-size:19px}
+  .nav-cta{padding:8px 14px}
+  .fabs{bottom:max(12px,env(safe-area-inset-bottom));right:8px;gap:7px}
+  .fabs .f-b{width:44px;height:44px;font-size:19px}
+  .sc{padding:17px}
+  #finder .fb{font-size:14px;padding:8px 12px}
+  #finder .fc{gap:7px}
+  .limits{gap:6px}
+  .limits .jump{margin-left:auto}
+  .sb{font-size:16px}
+  .tr-h{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1!important;transform:none!important}
+}
+.g-sh a{color:#8a321a;text-decoration:underline;text-underline-offset:.18em}
+.g-sh .tag{color:#953219}
+.g-sh .tag-g{color:#79500b}
+.g-rarity.r-UR{color:#452f07;animation:none}
+.g-rarity.r-R,.g-rarity.r-SR,.g-rarity.r-SSR{color:#231b16;background:#f6e0c4}
+.fabs span{display:none}
+#finder .fabs a{text-decoration:none}
+.hero-tag,.stat-n{color:#a7371e}
+@media(max-width:1350px){
+  .fabs{position:static;flex-direction:row;gap:8px}
+  .fabs .f-b{width:auto;height:auto;min-height:44px;font-size:14px;gap:4px;padding:8px 14px;border-radius:999px}
+  .fabs span{display:inline;font-weight:600}
+}
+@media(max-width:400px){
+  .sc-n{flex-basis:105px}
+  .sc .chk-btn{margin-left:0;padding:6px 9px}
+  .sc .sc-h{gap:6px}
+  .hero-tag{letter-spacing:.13em}
+  .hero-stats{margin-top:25px;padding-top:20px}
+}
 </style>
 </head>
 <body>
 
-<div class="fabs">
-  <button class="f-b f-b-g" id="btnGacha" title="拉麵抽卡">🍜</button>
-  <a href="#achievements" class="f-b" id="btnPass" title="我的拉麵成就" style="text-decoration:none">🏅</a>
-</div>
-
 <!-- Modal Gacha -->
-<div class="mdl" id="m-gacha">
+<dialog class="mdl" id="m-gacha" aria-label="從符合條件的未打卡店家抽一間">
   <div class="mc">
-    <button class="mc-cls" onclick="document.getElementById('m-gacha').classList.remove('on')">✕</button>
+    <button class="mc-cls" id="closeModal" aria-label="關閉">✕</button>
     <div id="g-res"></div>
     <div class="g-btns">
-      <button class="btn btn-g" onclick="rollGacha()">再一次！</button>
+      <button class="btn btn-g" id="rollAgain">再一次！</button>
       <button class="btn btn-p" id="g-acc">就吃這家</button>
     </div>
   </div>
-</div>
+</dialog>
 
 <nav id="nb"><div class="w">
 <a href="#" class="logo"><span>🍜</span><span>麵魂</span></a>
@@ -240,12 +326,12 @@ section{padding:80px 0}
 <div>
 <div class="hero-tag">TAIWAN RAMEN GUIDE · 2026</div>
 <h1>從一碗麵開始<br>成為<em>拉麵職人</em></h1>
-<p class="hero-desc">整合台灣拉麵協會、愛好會、拉麵地圖，<br>收錄全台 262 家詳細驗證拉麵店，橫跨 20 縣市。<br>不管你是新手還是老饕，都能找到命定的那碗。</p>
+<p class="hero-desc">今晚想吃清爽醬油，還是濃厚豚骨？<br>用地區、口味和預算縮小範圍，再看分店地址和資料出處。</p>
 <div class="hero-ctas"><a href="#finder" class="btn btn-p">🔍 搜尋店家</a><a href="#broth" class="btn btn-g">📖 湯頭圖鑑</a></div>
 <div class="hero-stats">
-<div><div class="stat-n">262</div><div class="stat-l">詳細驗證</div></div>
-<div><div class="stat-n">20</div><div class="stat-l">覆蓋縣市</div></div>
-<div><div class="stat-n">15+</div><div class="stat-l">湯頭類型</div></div>
+<div><div class="stat-n" id="statShops">—</div><div class="stat-l">候選店家</div></div>
+<div><div class="stat-n" id="statCities">—</div><div class="stat-l">覆蓋縣市</div></div>
+<div><div class="stat-n" id="statBroths">—</div><div class="stat-l">湯頭標籤</div></div>
 </div>
 </div>
 <div class="hero-vis">
@@ -444,9 +530,18 @@ section{padding:80px 0}
 <section id="finder"><div class="w">
 <div class="sl rv">RAMEN FINDER</div>
 <h2 class="st rv">找到你的命定拉麵</h2>
-<p class="ss rv">全台 235 家詳細驗證，依城市、湯頭、評分篩選。</p>
-<div class="fc rv"><div class="sb-wrap"><span class="sb-icon">🔍</span><input type="text" class="sb" id="si" placeholder="搜尋店名、地區、湯頭…"></div></div>
-<div class="fc rv" id="cf">
+<p class="ss"><span id="coverage">正在讀取店家資料。若無法顯示，請參閱<a href="https://github.com/voidful/mian-hun/blob/main/references/shops-detailed.md">店家索引</a>。</span><br>價格、評分與等候時間為歷史參考。出發前請確認分店公告。</p>
+<div class="fc rv"><div class="sb-wrap"><span class="sb-icon">🔍</span><input type="search" class="sb" id="si" aria-label="搜尋店名、地區、湯頭或捷運" placeholder="試試 臺北 大安 醬油"></div></div>
+<div class="limits">
+  <label>估價上限（元）<input id="budget" type="number" inputmode="numeric" min="0" step="1" placeholder="不限"></label>
+  <button type="button" id="clear" class="fb">清除條件</button>
+  <a class="jump" href="#cnt">查看結果 ↓</a>
+<div class="fabs">
+  <button class="f-b f-b-g" id="btnGacha" title="拉麵抽卡" aria-label="從篩選結果抽一家">🍜<span>抽一家</span></button>
+  <a href="#achievements" class="f-b" id="btnPass" title="我的拉麵成就" aria-label="我的拉麵成就" style="text-decoration:none">🏅<span>我的成就</span></a>
+</div>
+</div>
+<div class="fc rv" id="cf" role="group" aria-label="縣市">
 <button class="fb act" data-c="all">全部</button>
 <button class="fb" data-c="台北市">台北</button>
 <button class="fb" data-c="新北市">新北</button>
@@ -459,7 +554,7 @@ section{padding:80px 0}
 <button class="fb" data-c="宜蘭">宜蘭</button>
 <button class="fb" data-c="more">其他縣市</button>
 </div>
-<div class="fc rv" id="bf">
+<div class="fc rv" id="bf" role="group" aria-label="湯頭">
 <button class="fb act" data-b="all">全部湯頭</button>
 <button class="fb" data-b="豚骨">🦴豚骨</button>
 <button class="fb" data-b="雞白湯">🐔雞白湯</button>
@@ -468,22 +563,24 @@ section{padding:80px 0}
 <button class="fb" data-b="鹽味">🧂鹽味</button>
 <button class="fb" data-b="魚介">🐟魚介</button>
 </div>
-<div class="fc rv" id="ff">
+<div class="fc rv" id="ff" role="group" aria-label="特色">
 <button class="fb act" data-f="all">全部特色</button>
 <button class="fb" data-f="米其林">🌟米其林</button>
-<button class="fb" data-f="免排隊">⚡免排隊</button>
-<button class="fb" data-f="深夜營業">🌙深夜營業</button>
+<button class="fb" data-f="免排隊">估計 15 分內</button>
+<button class="fb" data-f="深夜營業">深夜標籤</button>
 <button class="fb" data-f="沾麵">🍜沾麵</button>
 <button class="fb" data-f="二郎系">🗻二郎系</button>
 </div>
-<div class="fc rv" id="sf">
+<div class="fc rv" id="sf" role="group" aria-label="排序">
 <button class="fb act" data-s="rand">🎲探索(隨機)</button>
 <button class="fb" data-s="r">⭐評分(高到低)</button>
 <button class="fb" data-s="p">💲價格(低到高)</button>
 </div>
-<div class="sc-cnt" id="cnt"></div>
+<p id="save-note" role="status"></p>
+<div class="sc-cnt" id="cnt" tabindex="-1" role="status" aria-live="polite"></div>
+<p id="empty" hidden>試著放寬地區或預算，或<a href="https://github.com/voidful/mian-hun/blob/main/references/shops-detailed.md">查看含歷史紀錄的索引</a>。</p>
 <div class="sg" id="grid"></div>
-<div id="sentinel" style="height:20px; width:100%; margin-top:20px"></div>
+<button class="fb" id="loadMore" hidden>顯示更多店家</button>
 </div></section>
 
 <footer><div class="w">
@@ -491,14 +588,14 @@ section{padding:80px 0}
 <div><div class="fb-r">🍜 麵魂 MIAN-HUN</div><p class="fb-d">從一碗麵開始，成為台灣拉麵職人。開源拉麵資料庫，歡迎貢獻。</p></div>
 <div><h4>探索</h4><a href="#broth">湯頭圖鑑</a><a href="#know">拉麵百科</a><a href="#finder">店家搜尋</a></div>
 <div><h4>社群</h4><a href="https://taiwan-ramen-association.github.io" target="_blank">台灣拉麵協會</a><a href="https://www.facebook.com/groups/RamenTW/" target="_blank">拉麵愛好會 FB</a><a href="https://www.instagram.com/twramen.assoc/" target="_blank">IG @twramen.assoc</a></div>
-<div><h4>資料</h4><a href="../data/ramen-database.json" download>JSON 資料庫</a><a href="../data/ramen-shops.csv" download>CSV 資料</a></div>
+<div><h4>資料</h4><a href="../data/ramen-database.json?v=b5fc63509273" download>JSON 資料庫</a><a href="../data/ramen-shops.csv?v=ff397169283a" download>CSV 資料</a></div>
 </div>
-<div class="fb-b">© 2025-2026 麵魂 MIAN-HUN · 資料來源為公開資訊 · <a href="SOURCES.md">完整出處</a></div>
+<div class="fb-b">© 2025-2026 麵魂 MIAN-HUN · 資料來源為公開資訊 · <a href="https://github.com/voidful/mian-hun/blob/main/SOURCES.md">出處與限制</a></div>
 </div></footer>
 
 
 
-<script src="../data/shop-data.js"></script>
+<script src="../data/shop-data.js?v=078221cd918e"></script>
 <script>
 /* S was moved to ../data/shop-data.js */
 // Scroll Reveal
@@ -512,185 +609,6 @@ window.addEventListener('scroll',()=>{document.getElementById('nb').classList.to
 const bw=document.getElementById('bowlWrap');
 if(bw){for(let i=0;i<14;i++){const p=document.createElement('div');p.className='sakura';const s=3+Math.random()*5;p.style.cssText=`width:${s}px;height:${s}px;left:${10+Math.random()*80}%;top:${-5+Math.random()*12}%;animation-delay:${Math.random()*8}s;animation-duration:${5+Math.random()*5}s;--sx:${(Math.random()-.5)*50}px;--rot:${360+Math.random()*720}deg;opacity:0`;bw.appendChild(p)}}
 
-// Initialize completely random order on load
-S.forEach(s=>s._r=Math.random());
-
-// Finder
-let cc='all',cb='all',cff='all',cs='rand',sq='',show=15;
-const mainCities=['台北市','新北市','桃園市','台中市','台南市','高雄市','新竹'];
-const otherCities=['花蓮縣','宜蘭縣','嘉義市','台東縣','基隆市','屏東縣','彰化縣','苗栗縣','雲林縣','南投縣','新竹縣','澎湖縣','金門縣'];
-
-function filt(){
-  return S.filter(s=>{
-    const cm=cc==='all'||(cc==='more'?otherCities.some(o=>s.c.includes(o.replace('市','').replace('縣',''))):s.c.includes(cc.replace('市','').replace('縣','')));
-    const bm=cb==='all'||s.b.some(b=>b.includes(cb));
-    let fm=true;
-    if(cff!=='all'){
-      if(cff==='米其林') fm=(s.bg&&s.bg.includes('米其林'))||s.t.some(x=>x.includes('米其林'));
-      else if(cff==='免排隊') fm=s.w.includes('5分')||s.w.includes('10分')||s.w.includes('15分')||s.w.includes('免排队')||s.w.includes('免排隊')||s.w.includes('無需排隊');
-      else if(cff==='深夜營業') fm=s.t.some(x=>x.includes('深夜'));
-      else fm=s.b.some(x=>x.includes(cff))||s.t.some(x=>x.includes(cff))||(s.s&&s.s.includes(cff));
-    }
-    const sm=!sq||s.n.includes(sq)||s.c.includes(sq)||(s.d&&s.d.includes(sq))||s.b.some(b=>b.includes(sq))||(s.s&&s.s.includes(sq))||s.t.some(t=>t.includes(sq));
-    return cm&&bm&&fm&&sm;
-  }).sort((a,b)=>{
-    if(cs==='r') return b.r-a.r;
-    if(cs==='p') return a.p-b.p;
-    return b._r-a._r;
-  });
-}
-
-function render(append=false){
-  const f=filt(),shown=f.slice(append?show-15:0,show);
-  if(!append){
-    let st=cs==='r'?'(依評分排序)':(cs==='p'?'(依價格排序)':'(探索推薦)');
-    document.getElementById('cnt').textContent=`找到 ${f.length} 家${sq?' (搜尋: '+sq+')':''} ${st}`;
-  }
-  const html=shown.map((s,i)=>`
-    <div class="sc ${V.includes(s.n)?'vsd':''}" style="animation:cardIn .6s cubic-bezier(.16,1,.3,1) both; ${append?`animation-delay:${(i%15)*0.03}s`:''}">
-      ${s.bg?`<div class="sc-badge">${s.bg}</div>`:''}
-      <div class="sc-h">
-        <div class="sc-n">${s.n}</div>
-        <div class="sc-r">${s.r}</div>
-        <button class="chk-btn ${V.includes(s.n)?'vsd':''}" onclick="toggleV('${s.n}')">${V.includes(s.n)?'🏅 已攻略':'打卡'}</button>
-      </div>
-      <div class="sc-loc">📍 ${s.c}${s.d?' '+s.d:''}${s.m&&s.m!=='—'&&s.m!==''?' ｜ 🚇 '+s.m:''}</div>
-      <div class="sc-tags">${s.b.map(b=>`<span class="tag">${b}</span>`).join('')}${s.t.slice(0,2).map(t=>`<span class="tag tag-g">${t}</span>`).join('')}</div>
-      <div class="sc-det">
-        <div><span class="sc-dl">均價</span> $${s.p}</div>
-        <div><span class="sc-dl">等候</span> ${s.w||'—'}</div>
-      </div>
-      ${s.s?`<div class="sc-det" style="margin-top:6px;grid-template-columns:1fr"><div><span class="sc-dl">招牌</span> ${s.s.replace(/\|/g,' · ')}</div></div>`:''}
-    </div>`).join('');
-  if(append) document.getElementById('grid').insertAdjacentHTML('beforeend',html);
-  else document.getElementById('grid').innerHTML=html;
-}
-
-['c','b','f','s'].forEach(fid=>{
-  const p=document.getElementById(fid+'f');
-  if(!p)return;
-  p.addEventListener('click',e=>{
-    if(!e.target.matches('.fb'))return;
-    p.querySelectorAll('.fb').forEach(b=>b.classList.remove('act'));
-    e.target.classList.add('act');
-    if(fid==='c')cc=e.target.dataset.c;
-    if(fid==='b')cb=e.target.dataset.b;
-    if(fid==='f')cff=e.target.dataset.f;
-    if(fid==='s')cs=e.target.dataset.s;
-    show=15; render();
-  });
-});
-
-let debounce;
-document.getElementById('si').addEventListener('input',e=>{clearTimeout(debounce);debounce=setTimeout(()=>{sq=e.target.value.trim();show=15;render()},200)});
-
-// Infinite Scroll
-const sent=document.getElementById('sentinel');
-if(sent){
-  const io=new IntersectionObserver(e=>{
-    if(e[0].isIntersecting){
-      const l=filt().length;
-      if(show<l){ show+=15; render(true); }
-    }
-  },{rootMargin:'300px'});
-  io.observe(sent);
-}
-
-// Advanced Gamification (Trophies)
-let V = JSON.parse(localStorage.getItem('mh_v')||'[]');
-
-function renderAchievements(){
-  const eat_total = V.length;
-  const visited_shops = V.map(n => S.find(s=>s.n===n)).filter(Boolean);
-  
-  const tp_count = visited_shops.filter(s=>s.c.includes('台北')).length;
-  const tk_count = visited_shops.filter(s=>s.b.includes('豚骨')).length;
-  const tc_count = visited_shops.filter(s=>s.b.includes('雞白湯')||s.b.includes('鳥白湯')).length;
-  const star_count = visited_shops.filter(s=>(s.bg&&s.bg.includes('米其林'))||s.t.some(x=>x.includes('米其林'))).length;
-  
-  const TROPHIES = [
-    {n:'🔰 初心入魂', d:'踏出成為職人的第一步 (打卡 1 碗)', cur: eat_total, max: 1},
-    {n:'🏃 台北探路者', d:'攻略台北市拉麵名店 (打卡 3 家)', cur: tp_count, max: 3},
-    {n:'🦴 豚骨狂熱', d:'品嚐濃郁乳化豚骨湯 (打卡 3 家豚骨)', cur: tk_count, max: 3},
-    {n:'🐔 雞白湯信徒', d:'體驗金黃雞香膠原蛋白 (打卡 3 家雞白湯)', cur: tc_count, max: 3},
-    {n:'🌟 摘星美食家', d:'品嚐米其林推薦拉麵 (打卡 1 家米其林)', cur: star_count, max: 1},
-    {n:'👑 麵魂皇帝', d:'全台頂級探索者 (打卡 30 碗)', cur: eat_total, max: 30}
-  ];
-  
-  const trTotal = document.getElementById('tr-total');
-  if(trTotal) trTotal.textContent = eat_total;
-  
-  const trList = document.getElementById('tr-list');
-  if(trList){
-    trList.innerHTML = TROPHIES.map(t=>{
-      const unl = t.cur >= t.max;
-      const pct = Math.min(100, Math.floor((t.cur/t.max)*100));
-      return `
-      <div class="tr-c ${unl?'unl':''} rv">
-        <div class="tr-i">${unl?t.n.split(' ')[0]:'🔒'}</div>
-        <div class="tr-d">
-          <div class="tr-n">${t.n.split(' ')[1]}</div>
-          <div class="tr-desc">${t.d}</div>
-          <div class="tr-prog"><div class="tr-prog-b" style="width:${pct}%"></div></div>
-          <div class="tr-prog-t">${t.cur} / ${t.max}</div>
-        </div>
-      </div>
-      `;
-    }).join('');
-    // re-observe new items for scroll reveal
-    const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('vis');obs.unobserve(x.target)}})},{threshold:.06,rootMargin:'0px 0px -40px 0px'});
-    document.querySelectorAll('#tr-list .rv').forEach(el=>obs.observe(el));
-  }
-}
-
-window.toggleV = function(n){
-  if(V.includes(n)) V=V.filter(x=>x!==n);
-  else V.push(n);
-  localStorage.setItem('mh_v',JSON.stringify(V));
-  const cy = window.scrollY; render(); renderAchievements(); window.scrollTo(0,cy);
-};
-
-window.rollGacha = function(){
-  const unv=S.filter(s=>!V.includes(s.n));
-  if(unv.length===0){ alert('太神啦！全台制霸！沒有未打卡的店了！'); return; }
-  const s = unv[Math.floor(Math.random()*unv.length)];
-  let r='R', rt='';
-  if(s.r>=4.6 || (s.bg&&s.bg.includes('米其林'))){ r='UR'; rt='傳說の神級'; }
-  else if(s.r>=4.4){ r='SSR'; rt='必吃名店'; }
-  else if(s.r>=4.1){ r='SR'; rt='人氣好店'; }
-  else { r='R'; rt='街邊好味道'; }
-  
-  document.getElementById('g-res').innerHTML=`
-    <div class="g-rarity r-${r}">${r} ${rt}</div>
-    <div class="g-sh">
-      ${s.bg?`<span class="tag" style="float:right">${s.bg}</span>`:''}
-      <h3 style="font-family:var(--f1);font-size:22px;color:var(--ink);margin-bottom:8px">${s.n}</h3>
-      <div style="font-size:14px;color:var(--ink2);margin-bottom:12px;display:flex;align-items:center;gap:6px">📍 ${s.c} ${s.d||''} ${s.m?'🚇 '+s.m:''}</div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px">
-        <div style="background:rgba(255,255,255,0.6);padding:8px 12px;border-radius:8px">⭐ 評分: ${s.r}</div>
-        <div style="background:rgba(255,255,255,0.6);padding:8px 12px;border-radius:8px">⏱️ 等候: ${s.w||'未知'}</div>
-      </div>
-      ${s.s?`<div style="font-size:13px;font-weight:600;color:var(--acc);background:rgba(227,80,44,0.1);padding:10px 14px;border-radius:8px;">🍜 推薦: ${s.s}</div>`:''}
-    </div>
-  `;
-  document.getElementById('g-acc').onclick=()=>{
-    document.getElementById('m-gacha').classList.remove('on');
-    document.getElementById('si').value=s.n;
-    sq=s.n; cc='all'; cb='all'; cff='all'; 
-    document.querySelectorAll('.fb').forEach(b=>b.classList.remove('act'));
-    document.querySelector('#cf [data-c="all"]').classList.add('act');
-    document.querySelector('#bf [data-b="all"]').classList.add('act');
-    document.querySelector('#ff [data-f="all"]').classList.add('act');
-    show=15; render();
-    document.getElementById('cf').scrollIntoView({behavior:'smooth'});
-  };
-}
-document.getElementById('btnGacha').addEventListener('click',()=>{
-  rollGacha();
-  document.getElementById('m-gacha').classList.add('on');
-});
-
-render();
-renderAchievements();
 </script>
+<script src="finder.js?v=91e8bd07e360"></script>
 </body></html>

@@ -1,188 +1,53 @@
-# 🍜 麵魂 MIAN-HUN — 台灣拉麵 AI Skill
+# 🍜 麵魂 MIAN-HUN · 台灣拉麵指南
 
-> **The universal Taiwan ramen skill for every LLM.**。
-> 全台最完整的開源拉麵推薦引擎 — 跨平台 AI 拉麵助手  
+[開啟店家搜尋](https://eric-lam.com/mian-hun/website/index.html#finder) · [店家索引](references/shops-detailed.md) · [來源與限制](SOURCES.md) · [CSV](data/ramen-shops.csv)
 
-[網頁版](https://eric-lam.com/mian-hun/website/index.html)
+想在大安區找醬油拉麵？輸入「臺北 大安 醬油」，再填預算。搜尋以估價**上限**篩選，抽卡也會沿用條件。地址連到地圖搜尋，有單店出處的卡片會列出文章實際提到的項目。
 
-[![agentskills.io](https://img.shields.io/badge/agentskills.io-compatible-blue)](https://agentskills.io)
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
-![Shops](https://img.shields.io/badge/shops-1304+-D94F30)
-![Last Updated](https://img.shields.io/badge/updated-2026--04--15-green)
-![Version](https://img.shields.io/badge/version-5.2--verified-blue)
+**資料範圍**　原始資料快照為 2026-04-16。6.1 版共 211 筆紀錄，20 個縣市有 200 家候選。另保留 7 筆同址重複、3 筆待查、1 筆有停業報導的分店，方便用舊 ID 查資料。17 筆附補查連結與範圍。資料庫修訂日並非每間店的驗證日。
 
----
+評分、等候時間、價格與品項為歷史參考，無即時營業狀態。出發前請向店家確認。飲食限制或過敏原須另問店家，無法從湯頭名稱判斷。
 
-## ⚡ Quick Start
+## 離線查詢
 
-### Hermes Agent
-```bash
-hermes skills install voidful/mian-hun
+只需 Python 3.9 以上版本的標準函式庫。從專案根目錄執行以下指令。
+
+```sh
+python3 scripts/search_shops.py --city 臺北市 --district 大安 --broth 醬油 --max-price 340
+python3 scripts/search_shops.py "臺北 大安 醬油" --max-wait 30 --json
+python3 scripts/search_shops.py "麵屋一燈" --include-history
 ```
 
-### Claude (Claude Code / Claude.ai)
-Copy `SKILL.md` + `references/` to `~/.claude/skills/mian-hun/` or upload as `.skill` zip.
+第一個範例在 6.1 版會列出 3 家。大角拉麵估價為 270–340 元，若改填 300 元即會被排除。第二個範例排除等候未知的店。第三個查詢會顯示南京店的停業報導。無符合結果時，`--json` 回傳空陣列。
 
-### ChatGPT (Custom GPTs)
-1. Create a new GPT at https://chat.openai.com/gpts/create
-2. Paste `prompts/chatgpt-system.md` into Instructions
-3. Upload `data/ramen-database.json` as Knowledge
+## Using the skill
 
-### Gemini (Google AI Studio / Gems)
-1. Go to https://aistudio.google.com
-2. Paste `prompts/gemini-system.md` into System Instructions
-3. Upload `data/ramen-database.json`
+Attach [the JSON file](data/ramen-database.json) to your assistant. Use the
+[ChatGPT](prompts/chatgpt-system.md), [Gemini](prompts/gemini-system.md),
+[Claude Projects](prompts/claude-project.md) or [universal](prompts/universal-system.md)
+instructions. For a local skill, keep [SKILL.md](SKILL.md), `references/`,
+`SOURCES.md`, `scripts/` and `data/` together. The [compact JSON](data/ramen-database-min.json)
+contains the same records. Recommend only rows with `status == "candidate"`.
 
-### Any LLM
-Copy `prompts/universal-system.md` as your system prompt. Attach or reference `data/ramen-database.json`.
+- [湯頭、麵體與吃法](references/knowledge.md)
+- [推薦步驟與限制](references/recommendation-engine.md)
+- [店家名稱、地址、價位和出處](references/shops-detailed.md)
 
----
+## 維護與網站
 
-## 📁 Repo Structure
+1. 修改 [主檔](data/ramen-database.json)，每筆沿用唯一 ID。更新 `meta.count`、`meta.candidates`、修訂日與版本說明。來源欄位見 [SOURCES.md](SOURCES.md)。
+2. 執行下方指令同步 CSV、精簡 JSON、網站資料、資源版本和店家索引。直接修改衍生檔會在下次同步時被覆蓋。
+3. 在本機從專案根目錄啟動網站，開啟 <http://127.0.0.1:8000/website/>。打卡儲存在該瀏覽器內。網站會認得舊店名，重複紀錄計為同一家。
 
-```
-mian-hun/
-├── SKILL.md                          # agentskills.io skill (Hermes/Claude)
-├── README.md                         # This file
-├── LICENSE                           # CC BY 4.0
-├── SOURCES.md                        # All data sources with URLs
-├── CHANGELOG.md                      # Version history
-│
-├── prompts/                          # Platform-specific prompts
-│   ├── universal-system.md           # Works on any LLM
-│   ├── chatgpt-system.md             # Optimized for ChatGPT/GPTs
-│   ├── gemini-system.md              # Optimized for Gemini
-│   └── claude-project.md             # Claude Projects prompt
-│
-├── references/                       # Deep knowledge (loaded on demand)
-│   ├── knowledge.md                  # Ramen encyclopedia
-│   ├── shops-detailed.md             # 39 verified shops (full data)
-│   └── recommendation-engine.md      # Decision tree & rules
-│
-├── data/                             # Structured data
-│   ├── ramen-database.json           # Full 1304-shop database
-│   ├── ramen-database-min.json       # Compact version for LLMs
-│   └── ramen-shops.csv               # Spreadsheet-friendly
-│
-├── website/                          # GitHub Pages site
-│   └── index.html                    # Single-file app
-│
-└── scripts/                          # Utilities
-    ├── import_kml.py                 # Import Google Maps KML
-    └── update_verification_2026.py   # 262-shop verification update
+```sh
+python3 scripts/sync_data.py
+python3 scripts/sync_data.py --check
+python3 -m unittest discover -s tests -v
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
----
+若有自己的 KML，可先執行 `python3 scripts/import_kml.py map.kml --output review.json` 產生待核對清單。逐筆補齊分店資料、估價、來源與狀態後才加入主檔。
 
-## 📊 Data Coverage
+## License
 
-| Metric | Count | Source |
-|--------|-------|--------|
-| Total shops | 1,304 | Multi-source aggregation |
-| Detailed verified | 273 | Manual verification + 262-shop audit |
-| Cities covered | 22 | All Taiwan counties |
-| Broth types tracked | 12+ | Classification system |
-| Address verified | 8/9 | 2026-04 verification report |
-
-### City Distribution (Top 6)
-| City | Shops | Detailed |
-|------|-------|----------|
-| 台北市 | 280 | 18+ |
-| 新北市 | 180 | 8+ |
-| 台中市 | 150 | 12+ |
-| 高雄市 | 120 | 10+ |
-| 桃園市 | 90 | 6+ |
-| 台南市 | 80 | 6+ |
-
-### Market Pricing (Taipei, 2026)
-| Segment | Price Range | Examples |
-|---------|-------------|----------|
-| 平價高CP值 | 145-230元 | 好呷拉麵, 拉麵魚堺 |
-| 中價位 | 240-300元 | 屯京, 麵屋武藏 |
-| 連鎖品牌 | 260-320元 | 一風堂, 一蘭(310元) |
-| 高端特色 | 300-400元+ | 創作系, 限定 |
-
----
-
-## 🤖 What It Does
-
-1. **Custom Recommendations** — 5-question quick match (city, flavor, budget, wait time, weather)
-2. **Ramen Encyclopedia** — Broth types, noodle science, toppings, eating etiquette
-3. **Situation Matching** — Auto-adjust for: date night, family, late night, rainy day, budget
-4. **Learning Path** — Beginner → Advanced → Connoisseur progression
-
----
-
-## 📖 Data Sources
-
-All sources documented in [`SOURCES.md`](SOURCES.md). Primary:
-
-| Source | Type | URL |
-|--------|------|-----|
-| 台灣拉麵協會 | Organization | [taiwan-ramen-association.github.io](https://taiwan-ramen-association.github.io) |
-| 台灣拉麵愛好會 | FB Community (9萬+) | [facebook.com/groups/RamenTW](https://facebook.com/groups/RamenTW/) |
-| 台灣拉麵愛好會 IG | Social Media | [instagram.com/twramenclub](https://instagram.com/twramenclub/) |
-| 拉麵地圖 | Google My Maps (1071家) | [Google Maps](http://tinyurl.com/p6e9u8l) |
-| 台灣拉麵協會 IG | Social Media | [instagram.com/twramen.assoc](https://instagram.com/twramen.assoc/) |
-| Google Maps | Ratings & Info | Per-shop verification |
-| 食力 foodNEXT | Media | 2023年度85家必吃 |
-| Klook / 自由時報 / 妞新聞 | Media | Review aggregation |
-
----
-
-## 🏆 Hall of Fame — 台灣拉麵愛好會殿堂
-
-| Year | Champion | Broth | Note |
-|------|----------|-------|------|
-| 2016-2020 | 鬼金棒 | 辣麻味噌 | **五連霸** → 入殿堂 🏆 |
-| 2021 | 勝王 | 創作系 | First win |
-| 2022 | 勝王 | 創作系 | Two-peat |
-| 2023 | 勝王 | 創作系 | **三連霸** → 入殿堂 🏆 |
-
-### 2023年度 TOP 10（近10萬人票選）
-
-| Rank | Shop | Location | Highlight |
-|------|------|----------|-----------|
-| 🥇 1 | 勝王 | 台北中山・林森北路306號 | 三連霸，入殿堂 |
-| 🥈 2 | 塩琉 | 台北中正・重慶南路一段116號 | 龍蝦清湯 |
-| 🥉 3 | 五之神製作所 | 台北信義 | 東京名店，濃厚蝦湯 |
-| 4 | 辰拉麵 | 新北永和 | 前鷹流大師兄 |
-| 5 | 伊禾白湯 | 台北信義 | 限量40碗，Google 4.9 |
-| 6 | Okaeri お帰り | 台北大安 | 濃厚豚骨 |
-| 7 | 雞吉君拉麵 | 台北內湖 | 雞白湯先驅 |
-| 8 | 牛庵 | 台中西屯 | 牛骨湯頭 |
-| 9 | 拉麵公子 | 台北中山 | 大王具足蟲拉麵 |
-| 10 | 旨燕 | 台北中正 | 泡系拉麵 |
-
----
-
-## 🌐 Website
-
-Deploy `website/` to GitHub Pages for an interactive ramen finder:
-
-```bash
-# In repo settings → Pages → Source: /website
-```
-
-Live: `https://voidful.github.io/mian-hun/website`
-
----
-
-## 🤝 Contributing
-
-PRs welcome! See [`SOURCES.md`](SOURCES.md) for data format.
-
-To add a shop:
-1. Edit `data/ramen-shops.csv`
-2. Set `data_quality: detailed` and fill all fields
-3. Add source URL in the `source` column
-4. Submit PR
-
----
-
-## 📄 License
-
-Data: [CC BY 4.0](LICENSE) — free to share and adapt with attribution.
-Code: MIT.
-
-Sources are public information aggregated for educational purposes.
+Data: [CC BY 4.0](LICENSE). Code: MIT. Please credit the original sources and note changes.
