@@ -357,7 +357,11 @@
       "notes": "全台6家分店：敦南店（首店）、中山店、新光三越A8店、林口三井店、新竹巨城店、台中誠品店。高雄夢時代店（2025/2歇業）及台南南紡店已關閉。台中以南目前僅剩台中誠品1家。2025/9舉辦登台14週年活動。",
       "source": "Google Maps",
       "badge": "",
-      "status": "candidate"
+      "status": "candidate",
+      "source_title": "Uber Eats・屯京拉麵中山店菜單",
+      "source_url": "https://www.ubereats.com/tw/store/%E5%B1%AF%E4%BA%AC%E6%8B%89%E9%BA%B5-%E4%B8%AD%E5%B1%B1%E5%BA%97/NR_QDfd8UBS56Ld4u1p5Vg",
+      "source_scope": "中山店地址與味噌豚骨品項。外送價格不代表內用價格",
+      "source_checked": "2026-12-27"
     },
     {
       "id": "chikumo",
@@ -1011,7 +1015,11 @@
       "notes": "北海道蝦頭熬製湯底，台灣限定淡麗口味",
       "source": "Klook 2026台北拉麵推薦",
       "badge": "",
-      "status": "candidate"
+      "status": "candidate",
+      "source_title": "一幻官網・台北信義店",
+      "source_url": "https://www.ebisoba.com/igtaipei/",
+      "source_scope": "信義店地址與蝦味噌拉麵",
+      "source_checked": "2026-12-27"
     },
     {
       "id": "sanran-taipei",
@@ -1323,7 +1331,11 @@
       "notes": "鷹流創始人鷹老新店，只做宵夜場22:00-01:00。生薑湯頭獨特",
       "source": "拉麵浪人深夜拉麵12間",
       "badge": "",
-      "status": "candidate"
+      "status": "candidate",
+      "source_title": "食尚玩家・麵屋和創",
+      "source_url": "https://supertaste.tvbs.com.tw/infocard/24024",
+      "source_scope": "延吉街地址與報導中的辛味噌拉麵",
+      "source_checked": "2026-12-27"
     },
     {
       "id": "takumo-ramen",
@@ -1759,7 +1771,11 @@
       "notes": "限定辣雞白：日本紅白味噌+鬼椒+花椒+青花椒。2020/2023金賞入選",
       "source": "自由時報玩咖 2023 Top10; 好好玩FUNIT",
       "badge": "⭐ 金賞",
-      "status": "candidate"
+      "status": "candidate",
+      "source_title": "自由時報玩咖・2024 年人氣拉麵報導",
+      "source_url": "https://playing.ltn.com.tw/article/30327",
+      "source_scope": "2024-11-01 刊出的西門店限定辣雞白含味噌，未確認目前供應或門牌",
+      "source_checked": "2026-12-27"
     },
     {
       "id": "donzan-ramen",
@@ -1829,7 +1845,11 @@
       "notes": "日本師傅親自掌廚，自家製麵條，價格平實。台中/高雄也有分店",
       "source": "Klook 2026台北拉麵推薦",
       "badge": "",
-      "status": "candidate"
+      "status": "candidate",
+      "source_title": "心心集團・台灣山形心心",
+      "source_url": "https://www.shinshin-g.com/?page_id=244",
+      "source_scope": "士林店地址與山形辛味噌拉麵",
+      "source_checked": "2026-12-27"
     },
     {
       "id": "tokunooya",

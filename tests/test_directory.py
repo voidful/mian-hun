@@ -7,7 +7,7 @@ import unittest
 
 from scripts.import_kml import review_rows
 from scripts.search_shops import find, wait_minutes
-from scripts.sync_data import DB, DATA, generated, spreadsheet, validate
+from scripts.sync_data import DB, DATA, generated, menu_summary, spreadsheet, validate
 
 
 class DirectoryTests(unittest.TestCase):
@@ -78,6 +78,12 @@ class DirectoryTests(unittest.TestCase):
         self.rows[0]['id'] = self.rows[1]['id']
         with self.assertRaises(ValueError):
             validate(self.db)
+
+    def test_index_keeps_distinct_specialties_in_order(self):
+        self.assertEqual(menu_summary({
+            'broth_types': ['雞白湯', '煮干'],
+            'specialties': '雞白湯|辣雞白湯| 煮干 |',
+        }), '雞白湯、煮干、辣雞白湯')
 
     def test_invalid_source(self):
         row = next(x for x in self.rows if x.get('source_url'))

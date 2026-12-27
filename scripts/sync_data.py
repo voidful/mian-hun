@@ -61,6 +61,12 @@ def clean(value):
     return str(value).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('|', '、').replace('\n', ' ')
 
 
+def menu_summary(shop):
+    items = [*shop['broth_types'], *shop['specialties'].split('|')]
+    labels = dict.fromkeys(item.strip() for item in items if item.strip())
+    return '、'.join(labels)
+
+
 def reference(db):
     lines = ['# 店家索引', '', '由 `scripts/sync_data.py` 根據主檔產生。更新時請編輯 [JSON](../data/ramen-database.json)。',
              '', '僅「候選」可用於推薦。價格是原始估計，查閱日僅限連結旁的欄位。出發前請確認分店仍營業與菜單。'
@@ -78,7 +84,7 @@ def reference(db):
         if s.get('source_url'):
             source += f" · [{clean(s['source_title'])}]({s['source_url']}) {s['source_checked']} · {clean(s['source_scope'])}"
         lines.append(f"| {status} | {clean(s['name'])} `{s['id']}` | {clean(s['district'] + s['address'])} | "
-                     f"{clean('、'.join(s['broth_types'] + [s['specialties']]).strip('、'))} | "
+                     f"{clean(menu_summary(s))} | "
                      f"{s['price_min']}–{s['price_max']} | {source} |")
     return '\n'.join(lines) + '\n'
 
