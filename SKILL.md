@@ -61,6 +61,17 @@ Q5: 天氣？ → 熱/冷/普通 (or auto-detect by season)
 📌 資料來源：[source]
 ```
 
+**Decision list:** After the recommendation, list what you assumed because the user
+did not say it. Put the assumption that changes the pick most first. Number each one,
+letter the alternatives, and mark the one you used. Include how you read vague words
+such as「不用排隊」. If the user replies「1b、2a」, search again with those changes.
+Skip the list when you assumed nothing.
+```
+📝 我先這樣假設：
+1 天氣：a 冷，選濃湯（採用）／b 熱，選沾麵
+2 「不用排隊」：a 估計 30 分鐘內（採用）／b 估計不用等
+```
+
 ### 2. Match the branch
 
 Filter to `status == "candidate"` before matching city, district and broth.
